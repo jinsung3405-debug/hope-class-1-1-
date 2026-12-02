@@ -1,0 +1,6 @@
+{
+  "name": "우리반 익명 마음 상담소",
+  "description": "중학교 우리반 30명(남 13 · 여 17)을 위한 익명 고민 상담 게시판, 교사·학생 코드 로그인, Supabase SQL 연동 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
