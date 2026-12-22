@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>홍대 댄스필름 크루</title>
+<meta name="claude:search" content="중학교 1학년 댄스부 학생 5명과 인솔교사 2명의 홍대 진로체험 하루 코스 웹앱. 11시부터 18시까지의 일정, 직업 역할 뽑기, 8카운트 비트메이커, 안무 카드와 콘티, 진로 기록장, 교사용 예약·안전·예산 점검을 담았다. 빨간 바탕에 춤추는 다섯 사람이 그려진 현장체험학습 일정표.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0f0e);--ink:light-dark(#1c1110,#fff1ec);--soft:light-dark(#ffe9e3,#3a1c18);--line:light-dark(#dcbdb5,#6b3a33);--mute:light-dark(#6b4a44,#dcb0a6);--red:#d92b1f;--redtext:light-dark(#b81f14,#ff8d7e);--sun:#ffd23c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,.big{font-family:"Black Han Sans","Noto Sans KR","Apple SD Gothic Neo",sans-serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,6.4vw,52px)}h2{font-size:clamp(26px,4vw,36px)}
+h3{font-size:18px;line-height:1.35;margin:0}p{margin:0;max-width:66ch}ul{margin:0;padding-left:1.2em}
+a{color:var(--redtext);text-underline-offset:3px}
+.in{max-width:1160px;margin:auto;padding-inline:max(5vw,16px)}
+header{background:var(--red);color:#fff;overflow:hidden}
+header .in{padding-top:clamp(24px,4vw,48px)}
+header p{margin-top:10px;font-size:17px}
+#now{display:inline-block;margin-top:16px;background:var(--sun);color:#1c1110;font-weight:700;padding:8px 14px;border-radius:6px}
+.crew{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:12px}
+.crew svg{display:block;width:100%;height:clamp(130px,27vw,290px);fill:none;stroke:currentColor;stroke-width:21;stroke-linecap:round;stroke-linejoin:round}
+.crew circle{fill:currentColor;stroke:none}.crew ellipse{fill:#a81a11;stroke:none}
+.floor{background:#a81a11}
+.floor .in{padding-block:0 14px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;font-weight:700;font-size:clamp(13px,2vw,18px)}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg)}
+nav .in{display:grid;grid-template-columns:repeat(5,1fr);padding-inline:max(0px,min(5vw,(100vw - 1040px)/2))}
+nav a{color:inherit;text-decoration:none;text-align:center;padding:14px 2px;font-weight:700;font-size:clamp(14px,2vw,16px);border-bottom:4px solid transparent}
+nav a[aria-current]{border-color:var(--red);background:var(--bg);color:var(--ink)}
+section{padding-block:clamp(28px,4vw,52px)}section[hidden]{display:none}
+.lead{margin:10px 0 24px;color:var(--mute)}
+.stop{display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 20px;padding-block:22px;border-top:1px solid var(--line)}
+.stop time{font-family:"Black Han Sans",sans-serif;font-size:28px;line-height:1.1;color:var(--redtext)}
+.stop time small{display:block;font:14px/1.6 "Noto Sans KR",sans-serif;color:var(--mute)}
+.stop.on{background:var(--soft);margin-inline:-14px;padding-inline:14px;border-radius:10px}
+.stop p{margin-top:6px}.job{color:var(--mute);font-size:15px}
+label.ck{display:flex;gap:10px;align-items:flex-start;padding:10px 0;cursor:pointer;min-height:44px}
+input[type=checkbox]{appearance:none;flex:none;width:24px;height:24px;margin:1px 0 0;border:2px solid var(--redtext);border-radius:5px;background:var(--bg)}
+input[type=checkbox]:checked{background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='4'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E")}
+input:checked+span{color:var(--mute)}
+@media(min-width:820px){.stop{grid-template-columns:110px minmax(0,1.15fr) minmax(0,1fr);gap:4px 32px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px 48px}}
+@media(max-width:819px){.stop .todo{grid-column:2}}
+button,.btn{font-family:inherit;font-size:16px;font-weight:700;line-height:1.2;min-height:46px;padding:10px 18px;border:0;border-radius:8px;background:var(--red);color:#fff;cursor:pointer}
+button.alt{background:var(--soft);color:var(--ink)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px;box-shadow:0 0 0 2px #1c1110}
+input[type=text],input[type=number],textarea,select{font-family:inherit;font-size:16px;line-height:1.4;width:100%;min-height:46px;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+textarea{min-height:92px;resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-block:16px}
+.role{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 28px;padding-block:20px;border-top:1px solid var(--line)}
+@media(min-width:720px){.role{grid-template-columns:200px minmax(0,1fr)}}
+.role b.big{font-size:24px;display:block;margin-bottom:8px}
+.beat{background:var(--red);color:#fff}
+.beat .lead{color:#fff}
+#grid{display:grid;grid-template-columns:52px repeat(8,minmax(0,1fr));gap:5px;max-width:860px;align-items:center;font-weight:700;font-size:14px}
+#grid button{padding:0;min-height:46px;background:#a81a11;border-radius:6px}
+#grid button[aria-pressed=true]{background:var(--sun)}
+#grid .hit{box-shadow:inset 0 0 0 3px #fff}
+#grid i{font:22px/1 "Black Han Sans",sans-serif;text-align:center;opacity:.75}#grid i.hit{opacity:1;color:var(--sun);box-shadow:none}
+.beat button{background:#fff;color:#1c1110}.beat label{font-weight:700;display:flex;align-items:center;gap:10px}
+input[type=range]{accent-color:var(--sun);width:170px;height:44px}
+#moves{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+#moves button{background:var(--soft);color:var(--ink);text-align:left;padding:16px;min-height:130px;font-weight:500;line-height:1.45;display:block}
+#moves b{display:block;font:22px/1.2 "Black Han Sans",sans-serif;color:var(--redtext);margin-bottom:6px}
+.cut{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 14px;padding-block:16px;border-top:1px solid var(--line)}
+@media(min-width:720px){.cut{grid-template-columns:110px 1fr 1.4fr;align-items:center}}
+.gap{margin-top:44px}
+.f{display:grid;gap:6px;margin-block:14px;font-weight:700}.f input,.f textarea,.f select{font-weight:400}
+table{width:100%;border-collapse:collapse;max-width:760px}td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}th{font-size:14px}td:last-child,th:last-child{text-align:right;white-space:nowrap}td input{max-width:110px}
+.sum{font-size:28px;margin-top:14px}
+.list>div{padding-block:16px;border-top:1px solid var(--line)}.list p{margin-top:4px}
+#toast{position:fixed;inset:auto 16px 20px;margin:auto;width:fit-content;max-width:90%;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:8px;font-weight:700;z-index:9}#toast:empty{display:none}
+#out{margin-top:12px}
+footer{background:var(--red);color:#fff;padding-block:24px;font-size:15px}
+@media(prefers-reduced-motion:no-preference){.crew g{animation:b 1.2s ease-in-out infinite alternate}.crew svg:nth-child(even) g{animation-delay:-.6s}@keyframes b{to{transform:translateY(-7px)}}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<h1>홍대 댄스필름 크루</h1>
+<p>2027년 1월 6일 수요일, 오전 11시 홍익대 정문에서 오후 6시까지. 다섯 명이 다섯 직업을 맡아 30초 댄스필름 한 편을 만듭니다.</p>
+<div id="now" role="status">11:00 홍익대 정문 집결</div>
+<div class="crew" id="dancers" aria-hidden="true"></div>
+</div>
+<div class="floor"><div class="in"><span>안무가</span><span>음악 PD</span><span>영상감독</span><span>스타일</span><span>기획자</span></div></div>
+</header>
+<nav aria-label="메뉴"><div class="in"><a href="#course">코스</a><a href="#crew">역할</a><a href="#make">만들기</a><a href="#log">기록</a><a href="#teacher">선생님</a></div></nav>
+<main>
+<section id="p-course"><div class="in">
+<h2>거리에서 모으고, 스튜디오에서 배우고, 직접 찍기</h2>
+<p class="lead">미션을 마칠 때마다 체크하세요. 당일에는 지금 있어야 할 곳이 표시됩니다. 스튜디오와 카페는 예약 후 확정됩니다.</p>
+<div id="stops"></div>
+</div></section>
+
+<section id="p-crew" hidden><div class="in">
+<h2>오늘 나의 직업</h2>
+<p class="lead">이름이나 별명을 적고 역할을 섞어 보세요. 춤은 다섯 명 모두 춥니다. 역할은 작품에서 책임지는 일입니다.</p>
+<div class="row"><button id="shuffle">역할 섞기</button></div>
+<div id="roles"></div>
+</div></section>
+
+<section id="p-make" hidden style="padding-top:0">
+<div class="beat"><div class="in" style="padding-block:clamp(28px,4vw,52px)">
+<h2>우리 크루 비트</h2>
+<p class="lead">한 칸이 춤의 한 카운트입니다. 직접 만든 비트로 찍으면 영상에 남의 음원을 쓰지 않아도 됩니다.</p>
+<div id="grid"></div>
+<div class="row"><button id="play">재생</button><button id="clear">비우기</button><label for="bpm">빠르기 <input type="range" id="bpm" min="70" max="140"><span id="bpmv"></span></label></div>
+<div class="row" id="presets"></div>
+</div></div>
+<div class="in">
+<div class="gap"><h2>8카운트 안무 카드</h2>
+<p class="lead">카드 한 장이 2카운트입니다. 마음에 들지 않는 카드는 눌러서 그 장만 바꾸세요.</p>
+<div id="moves"></div><div class="row"><button id="draw">네 장 새로 뽑기</button></div></div>
+<div class="gap"><h2>30초 콘티</h2>
+<p class="lead">6초씩 다섯 컷입니다. 예시를 지우고 우리 장면으로 고쳐 쓰세요.</p>
+<div id="cuts"></div></div>
+</div></section>
+
+<section id="p-log" hidden><div class="in">
+<h2>진로 기록장</h2>
+<p class="lead">다섯 명이 번갈아 씁니다. 이름을 고르면 각자의 기록이 열립니다.</p>
+<label class="f" for="who">누구의 기록인가요?<select id="who"></select></label>
+<div class="two" id="qs"></div>
+<div class="row"><button id="copy">이 기록 복사하기</button></div>
+<div id="out"></div>
+<div class="gap"><h2>강사님께 묻는 질문</h2>
+<p class="lead">스튜디오 수업 마지막 15분에 한 사람이 하나씩 묻습니다.</p>
+<ul><li>춤을 직업으로 삼겠다고 정한 순간은 언제였나요?</li><li>춤추는 시간 말고 하루에 어떤 일을 하시나요?</li><li>수입이 일정하지 않을 때는 어떻게 하시나요?</li><li>다쳤을 때나 무대를 그만두면 어떤 길이 있나요?</li><li>중학교 1학년으로 돌아간다면 무엇을 먼저 배우시겠어요?</li></ul></div>
+</div></section>
+
+<section id="p-teacher" hidden><div class="in">
+<h2>예약 전에는 코스가 확정되지 않습니다</h2>
+<p class="lead">아래 가격과 영업 정보는 2026년 12월에 웹에서 찾은 내용입니다. 전화로 확인한 것이 아니니 예약할 때 다시 물어보세요.</p>
+<div class="two"><div><h3>출발 전 할 일</h3><div id="pre"></div></div><div><h3>당일 지킬 일</h3><div id="safe"></div></div></div>
+
+<div class="gap"><h2>인원 확인</h2>
+<p class="lead">자리를 옮길 때마다 학생 5명을 직접 세고 누르세요. 누른 시각이 남습니다.</p>
+<div class="row"><button id="count">학생 5명 확인</button><button class="alt" id="undo">마지막 기록 취소</button></div><div id="counts"></div></div>
+
+<div class="gap"><h2>두 선생님의 역할 나누기</h2><div class="list two">
+<div><h3>30대 남자 선생님</h3><p>길 안내와 선두, 예약처 연락, 결제, 야외 촬영 때 차도 쪽에 서기.</p></div>
+<div><h3>50대 여자 선생님</h3><p>후미와 인원 확인, 탈의실·화장실 동행, 약과 건강 상태 확인, 스튜디오 참관석에서 활동 기록.</p></div>
+<div><h3>조를 나눌 때</h3><p>학생 3명과 2명으로 나누고 선생님이 한 분씩 맡습니다. 학생과 교사가 단둘이 있는 상황은 만들지 않습니다.</p></div>
+<div><h3>아픈 학생이 생기면</h3><p>촬영을 멈추고 모두 실내로 옮깁니다. 한 분이 보호자·학교에 연락하고 다른 분이 나머지 학생과 함께 있습니다. 응급은 119, 범죄·실종은 112.</p></div>
+</div></div>
+
+<div class="gap"><h2>예약 후보</h2><div class="list">
+<div><h3>댄스 수업</h3><p><a href="https://www.taling.me/talent/33414">탈잉 홍대 케이팝 원데이클래스</a>는 2시간 32,900원, 그룹 3~8명으로 안내되어 있습니다. <a href="https://www.kkday.com/en-us/product/164393">Rawgraphy 원데이 클래스</a>는 1시간 30분에 영상 촬영이 포함되지만 검색 당시 매진이었습니다. <a href="https://mochaclass.com/btob/class/699e3e781a78517ea619b8fc">모카클래스 단체 수업</a>도 문의할 수 있습니다.</p><p>물어볼 것: 평일 오후 1시 30분부터 95분 구성이 되는지(2시간 고정이면 점심을 20분 앞당깁니다), 중학생 5명 수업, 강사 인터뷰 15분, 탈의실, 교사 참관석, 촬영 허용.</p></div>
+<div><h3>수업 예약이 안 될 때</h3><p>전신거울이 있는 연습실을 빌려 안무 카드로 직접 창작합니다. <a href="https://www.spacecloud.kr/space/17913">아트플랜트 홍대점 A룸</a>(20평, 최대 10명, 시간당 10,000원, 마이크·앰프 사용 불가)과 <a href="https://www.spacecloud.kr/space/46251">아트파이 스튜디오 A홀</a>(11평, 최대 10명, 낮 시간당 11,000원)이 있습니다.</p></div>
+<div><h3>점심</h3><p><a href="https://place.map.kakao.com/27296903">두끼떡볶이 홍대점</a>, 홍익로6길 8 준봉빌딩 2~3층, 11시 개점. 전화는 카카오맵 기준 02-325-0737. 7명 자리와 알레르기, 매운맛 조절을 확인하세요. 대안은 <a href="https://www.instagram.com/happy_toss_dd/">또보겠지떡볶이 해피토스점</a>(11시 30분 개점)입니다.</p></div>
+<div><h3>상상마당</h3><p>어울마당로 65, 11~21시로 안내되어 있고 전화는 02-330-6200. 그날 여는 층과 전시를 확인하세요. 쉬는 날이면 양화로 141 케이팝 스퀘어 홍대에서 앨범 디자인을 살펴봅니다.</p></div>
+</div></div>
+
+<div class="gap"><h2>날씨가 나쁘면</h2><p class="lead">비·눈·한파특보·미세먼지 나쁨이면 거리 활동을 10분으로 줄이고, 댄스필름은 스튜디오에서 1시간 더 빌려 찍습니다. 상상마당과 카페 일정은 그대로 둡니다. 레드로드 일부가 지하철 공사 영향을 받는다는 글이 있으니 답사 때 촬영 자리를 정하세요.</p></div>
+
+<div class="gap"><h2>예산 계산</h2><p class="lead">단가는 어림값입니다. 견적을 받으면 숫자를 바꾸세요. 교통비는 뺐습니다.</p>
+<table><thead><tr><th>항목</th><th>단가(원)</th><th>수량</th><th>합계</th></tr></thead><tbody id="bud"></tbody></table><p class="big sum" id="sum"></p></div>
+</div></section>
+</main>
+<footer><div class="in">체크와 기록은 이 기기의 브라우저에만 저장되고 다른 사람에게 보이지 않습니다. 휴대폰을 바꾸면 이어지지 않으니 기록은 복사해 두세요.</div></footer>
+<div id="toast" role="status"></div>
+<script>
+{
+const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const map=q=>'https://map.naver.com/p/search/'+encodeURIComponent(q);
+
+const stops=[
+['11:00','11:20','홍익대학교 정문','와우산로 94','인원을 확인하고 역할을 뽑습니다. 크루 이름을 정하고 촬영 약속을 함께 읽습니다.','기획자: 하루 계획과 약속 관리','홍익대학교 정문',['크루 이름 정하기','역할 뽑기','정문 앞에서 시작 사진 찍기']],
+['11:20','12:00','레드로드와 걷고싶은거리','움직임 수집 산책','간판, 벽화, 사람들의 걸음에서 춤이 될 모양을 찾습니다. 어두워지기 전에 오후 촬영 자리도 봐 둡니다.','안무가·스타일리스트: 관찰로 아이디어 모으기','홍대 레드로드',['춤으로 바꿀 모양 5개 찍기','크루의 색 2가지 고르기','안전한 촬영 자리 2곳 고르기']],
+['12:00','13:10','점심: 떡볶이 뷔페','두끼떡볶이 홍대점(예약 필요)','12시에 바로 앉습니다. 다 먹은 뒤 만들기 탭에서 비트를 고릅니다. 1시 30분에 춤을 추니 과식은 피합니다.','음악 PD: 장면에 맞는 소리 고르기','두끼떡볶이 홍대점',['알레르기와 매운맛 확인하기','비트 하나 완성하기','양치하고 화장실 다녀오기']],
+['13:10','15:40','댄스 스튜디오','홍대입구역 주변(예약 필요)','옷을 갈아입고 1시 30분부터 수업을 듣습니다. 3시 5분부터 강사님을 인터뷰하고, 땀을 닦고 마른 옷으로 갈아입으며 콘티를 정리합니다.','안무가·댄서·댄스 강사: 전문가에게 직접 배우기','홍대 댄스 스튜디오',['준비운동 10분 하기','8카운트 안무 완성하기','강사님께 질문 하나씩 하기','마른 옷으로 갈아입기']],
+['15:40','16:25','레드로드 댄스필름 촬영','오전에 골라 둔 자리','해가 지기 전에 다섯 컷을 찍습니다. 한 컷은 세 번까지만 찍고, 추우면 두 컷마다 실내에서 쉽니다.','영상감독·촬영감독: 구도와 움직임 정하기','홍대 레드로드',['외투와 짐을 한곳에 모으기','다섯 컷 찍기','지나가는 사람 얼굴이 나왔는지 확인하기']],
+['16:25','17:00','KT&G 상상마당','어울마당로 65','디자인 상품과 공연·전시 포스터를 봅니다. 내가 만든다면 어떤 굿즈와 포스터를 낼지 이야기합니다.','굿즈 디자이너·공연기획자: 작품을 알리는 일','KT&G 상상마당 홍대',['눈에 띄는 포스터 하나 고르기','우리 크루 굿즈 한 가지 상상하기']],
+['17:00','17:40','카페 편집실과 시사회','7명이 앉을 카페(예약 필요)','따뜻한 음료를 마시며 컷을 이어 붙이고 비트를 얹습니다. 5시 30분에 함께 보고 진로 기록을 남깁니다.','영상 편집자: 이야기의 순서 만들기','홍대입구역 단체석 카페',['30초로 편집하기','함께 보고 칭찬 한마디씩 하기','진로 기록장 쓰기']],
+['17:40','18:00','홍대입구역 해산','안전한 귀가','퇴근 시간이라 붐빕니다. 두 줄로 이동해 역에서 인원을 세고, 6시에 보호자에게 귀가 문자를 보냅니다.','기획자: 끝까지 책임지는 마무리','홍대입구역',['짐 확인하기','보호자에게 연락하기','집에 도착하면 선생님께 알리기']]];
+
+const roles=[
+['안무가','몸으로 이야기를 만드는 사람','안무 카드를 8카운트로 잇고, 모두가 할 수 있는 동작으로 고칩니다. 대형도 정합니다.','함께 볼 직업: 댄서, 댄스 강사, 뮤지컬 안무감독, 무용치료사'],
+['음악 PD','춤의 박자를 만드는 사람','비트를 만들고 빠르기를 정합니다. 촬영 때 재생과 카운트를 맡습니다.','함께 볼 직업: 작곡가, 음향 엔지니어, DJ, 게임 사운드 디자이너'],
+['영상감독','춤을 화면으로 옮기는 사람','콘티를 완성하고 카메라 위치와 촬영 순서를 정합니다. 편집을 이끕니다.','함께 볼 직업: 촬영감독, 영상 편집자, 모션그래픽 디자이너'],
+['스타일리스트','크루의 첫인상을 만드는 사람','크루의 색 두 가지로 옷과 소품을 맞춥니다. 춤추기 편하고 따뜻한지도 봅니다.','함께 볼 직업: 의상 디자이너, 메이크업 아티스트, 무대미술가'],
+['공연기획자','모두가 제시간에 움직이게 하는 사람','시간을 알리고 사진 동의를 확인합니다. 시사회 순서와 제목을 정합니다.','함께 볼 직업: 매니저, 무대감독, 축제 기획자, 홍보 담당자']];
+
+const moves=[['횡단보도','한 발씩 크게 건너듯 옆으로 두 걸음'],['간판 불빛','손바닥을 접었다가 활짝 펴기'],['지하철 문','두 팔을 가운데서 양옆으로 열기'],['버스킹 기타','허리 옆에서 줄을 튕기며 무릎 튕기기'],['골목 모퉁이','어깨부터 반 바퀴 돌기'],['그래피티','팔 전체로 큰 곡선 그리기'],['붉은 길','한 발을 앞으로 밀고 천천히 끌어오기'],['바람 부는 날','몸통을 좌우로 크게 흔들기'],['셔터 소리','빠르게 포즈 하나, 멈춤'],['계단','무릎을 굽혀 세 단 내려갔다가 올라오기'],['비둘기','목을 앞뒤로 두 번, 어깨는 고정'],['떡볶이 냄비','두 손으로 원을 저으며 골반 돌리기'],['헤드폰','한 손을 귀에 대고 고개로 박자 타기'],['친구 발견','멀리 손을 뻗고 가볍게 점프'],['엘리베이터','가슴을 위아래로 한 번씩 움직이기'],['핫팩','손을 비비다가 앞으로 밀어내기']];
+const cuts0=[['홍대 거리 전체','멀리서 다섯 명이 걸어 들어온다'],['발만 가까이','다섯 명의 발이 같은 박자에 멈춘다'],['정면, 허리 위','8카운트 안무를 함께 춘다'],['옆에서 따라가기','한 명씩 자기 동작을 보여 준다'],['낮은 곳에서 위로','다섯 명이 모여 마지막 포즈']];
+const tracks=['쿵','짝','츠','뿅'];
+const presets={'걷는 비트':[96,'10001000','00100010','11111111','00000001'],'힙합':[88,'10010100','00100010','10111011','00010000'],'신나게':[124,'11111111','00100010','01010101','10010010']};
+const qs=[['best','오늘 가장 몰입한 순간은 언제였나요?'],['role','내가 맡은 직업에서 재미있던 점과 어려웠던 점은?'],['help','우리 크루에 내가 보탠 것은 무엇인가요?'],['next','더 알아보고 싶은 직업과 이번 방학에 해 볼 일 하나는?']];
+const pre=['학교에 체험학습 계획을 내고 방학·출결 처리 확인하기','보호자 참가 동의와 촬영 동의 따로 받기','알레르기·복용약·부상 여부 확인하기','보험 적용 범위를 학교에 확인하기','댄스 스튜디오 예약하기','점심 7명, 카페 7명 자리 예약하기','같은 요일 같은 시간에 답사하기','비상연락망을 두 선생님 모두 종이로 지니기','준비물 안내: 여벌 상의, 운동화, 물, 보조배터리, 핫팩'];
+const safe=['학생 혼자 움직이지 않기. 화장실도 짝과 함께','차가 다니는 길에서는 촬영하지 않기','탈의실·화장실에서는 휴대폰 꺼내지 않기','동의 없는 얼굴은 찍지도 올리지도 않기','영상은 크루 안에서만 보고 공개는 보호자 동의 후 하기','길거리 캐스팅이나 연락처 요구는 바로 선생님께 알리기','길을 잃으면 그 자리에서 전화하고 가까운 가게 안에서 기다리기'];
+const bud0=[['점심',12000,7],['댄스 수업',33000,5],['촬영용 연습실 추가(시간)',11000,1],['카페 음료',6000,7],['간식·핫팩',3000,7]];
+
+const KEY='hongdae-crew-v1';
+let S={names:['','','','',''],order:[0,1,2,3,4],ck:{},grid:presets['걷는 비트'].slice(1).map(r=>[...r].map(Number)),bpm:96,mv:[0,5,2,8],cuts:cuts0.map(c=>[...c]),log:{},who:0,counts:[],bud:bud0.map(b=>[b[1],b[2]])};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+let tt;const toast=m=>{$('toast').textContent=m;clearTimeout(tt);tt=setTimeout(()=>$('toast').textContent='',2500)};
+const nm=i=>S.names[i].trim()||'크루원 '+(i+1);
+const ck=(id,t)=>`<label class="ck" for="${id}"><input type="checkbox" id="${id}" ${S.ck[id]?'checked':''}><span>${t}</span></label>`;
+
+/* 그림 */
+const poses=[
+['#fff','M100 92L96 178M100 98L56 72L34 30M100 98L146 74L172 34M96 178L60 226L70 286M96 178L142 214L138 286','104 50'],
+['#1c1110','M100 100L104 184M100 106L52 118L28 82M100 106L142 136L112 158M104 184L74 232L36 284M104 184L140 226L144 286','92 56'],
+['#ffd23c','M108 98L88 178M108 104L62 92L78 50M108 104L156 118L186 88M88 178L52 220L56 286M88 178L132 206L176 232','118 56'],
+['#fff','M96 96L106 180M96 102L62 142L98 164M96 102L138 72L122 28M106 180L72 224L44 284M106 180L144 228L136 286','88 52'],
+['#1c1110','M98 94L98 180M98 100L48 100L18 66M98 100L150 100L184 134M98 180L58 212L34 284M98 180L138 212L166 284','98 50']];
+$('dancers').innerHTML=poses.map(([c,d,h])=>`<svg viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" style="color:${c}"><ellipse cx="102" cy="293" rx="88" ry="9"/><g><path d="${d}"/><circle cx="${h.split(' ')[0]}" cy="${h.split(' ')[1]}" r="25"/></g></svg>`).join('');
+
+/* 코스 */
+$('stops').innerHTML=stops.map((s,i)=>`<article class="stop" id="s${i}"><time>${s[0]}<small>${s[1]}까지</small></time><div><h3>${s[2]}</h3><div class="job">${s[3]} · <a href="${map(s[6])}">네이버 지도</a></div><p>${s[4]}</p><p class="job">${s[5]}</p></div><div class="todo">${s[7].map((m,j)=>ck(`m${i}-${j}`,m)).join('')}</div></article>`).join('');
+const at=t=>new Date(`2027-01-06T${t}:00+09:00`).getTime();
+const cur=()=>{const n=Date.now();return stops.findIndex(s=>n>=at(s[0])&&n<at(s[1]))};
+const tick=()=>{const n=Date.now(),c=cur();stops.forEach((s,i)=>$('s'+i).classList.toggle('on',i===c));
+ const kst=t=>Math.floor((t+324e5)/864e5),d=kst(at('11:00'))-kst(n);
+ const t=c>=0?`지금: ${stops[c][2]} (${stops[c][1]}까지)`:d>0?`출발까지 ${d}일 · 11:00 홍익대 정문 집결`:n<at('11:00')?'오늘 11:00 홍익대 정문 집결':'오늘의 촬영을 모두 마쳤습니다';
+ if($('now').textContent!==t)$('now').textContent=t};
+tick();setInterval(tick,20000);
+
+/* 역할 */
+const drawRoles=()=>{$('roles').innerHTML=S.names.map((n,i)=>{const r=roles[S.order[i]];return `<div class="role"><label class="f" style="margin:0;align-content:start" for="n${i}">크루원 ${i+1}<input type="text" id="n${i}" maxlength="12" placeholder="이름 또는 별명" value="${esc(n)}"></label><div><b class="big">${r[0]}</b><p><b>${r[1]}.</b> ${r[2]}</p><p class="job">${r[3]}</p></div></div>`}).join('')};
+const drawWho=()=>{$('who').innerHTML=S.names.map((_,i)=>`<option value="${i}" ${i==S.who?'selected':''}>${esc(nm(i))} · ${roles[S.order[i]][0]}</option>`).join('')};
+$('roles').oninput=e=>{S.names[+e.target.id.slice(1)]=e.target.value;save();drawWho()};
+$('shuffle').onclick=()=>{const o=S.order;for(let i=4;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}save();drawRoles();drawWho();toast('역할을 새로 나눴습니다')};
+
+/* 비트 */
+const drawGrid=()=>{$('grid').innerHTML='<span></span>'+[1,2,3,4,5,6,7,8].map((n,i)=>`<i data-c="${i}">${n}</i>`).join('')+tracks.map((t,r)=>`<span>${t}</span>`+S.grid[r].map((v,c)=>`<button data-r="${r}" data-c="${c}" aria-pressed="${!!v}" aria-label="${t} ${c+1}카운트"></button>`).join('')).join('');$('bpm').value=S.bpm;$('bpmv').textContent=S.bpm};
+$('presets').innerHTML=Object.keys(presets).map(k=>`<button data-p="${k}">${k}</button>`).join('');
+$('presets').onclick=e=>{const p=presets[e.target.dataset.p];if(!p)return;S.bpm=p[0];S.grid=p.slice(1).map(r=>[...r].map(Number));save();drawGrid()};
+$('grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;const{r,c}=b.dataset;S.grid[r][c]=S.grid[r][c]?0:1;b.setAttribute('aria-pressed',!!S.grid[r][c]);save()};
+$('clear').onclick=()=>{const old=S.grid;S.grid=tracks.map(()=>Array(8).fill(0));save();drawGrid();if(old.flat().some(Boolean))toast('비트를 비웠습니다')};
+$('bpm').oninput=e=>{S.bpm=+e.target.value;$('bpmv').textContent=S.bpm;save()};
+let ac,noise,timer,step=0,next=0;
+const env=(t,v,d)=>{const g=ac.createGain();g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);g.connect(ac.destination);return g};
+const osc=(t,type,a,b,v,d)=>{const o=ac.createOscillator();o.type=type;o.frequency.setValueAtTime(a,t);o.frequency.exponentialRampToValueAtTime(b,t+d);o.connect(env(t,v,d));o.start(t);o.stop(t+d)};
+const hiss=(t,f,v,d)=>{const s=ac.createBufferSource(),q=ac.createBiquadFilter();s.buffer=noise;q.type='highpass';q.frequency.value=f;s.connect(q).connect(env(t,v,d));s.start(t);s.stop(t+d)};
+const hits=[t=>osc(t,'sine',150,45,.9,.32),t=>hiss(t,1400,.5,.18),(t,b)=>{hiss(t,7000,.22,.05);hiss(t+b/2,7000,.14,.05)},t=>osc(t,'triangle',523,784,.3,.22)];
+const show=c=>document.querySelectorAll('#grid [data-c]').forEach(b=>b.classList.toggle('hit',+b.dataset.c===c));
+const stop=()=>{clearInterval(timer);timer=0;show(-1);$('play').textContent='재생'};
+$('play').onclick=async()=>{if(timer)return stop();
+ try{if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();noise=ac.createBuffer(1,ac.sampleRate,ac.sampleRate);const d=noise.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}
+ await ac.resume()}catch(e){return toast('이 브라우저에서는 소리를 낼 수 없습니다')}
+ if(timer)return;step=0;next=ac.currentTime+.08;$('play').textContent='멈춤';
+ timer=setInterval(()=>{while(next<ac.currentTime+.12){const b=60/S.bpm,c=step;S.grid.forEach((r,i)=>r[c]&&hits[i](next,b));setTimeout(()=>timer&&show(c),Math.max(0,(next-ac.currentTime)*1000));next+=b;step=(step+1)%8}},25)};
+document.addEventListener('visibilitychange',()=>document.hidden&&timer&&stop());
+
+/* 안무와 콘티 */
+const drawMoves=()=>{$('moves').innerHTML=S.mv.map((m,i)=>`<button data-i="${i}"><b>${i*2+1}–${i*2+2} ${moves[m][0]}</b>${moves[m][1]}</button>`).join('')};
+const other=()=>{let m;do m=Math.floor(Math.random()*moves.length);while(S.mv.includes(m));return m};
+$('moves').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;S.mv[i]=other();save();drawMoves();$('moves').children[i].focus()};
+$('draw').onclick=()=>{S.mv=moves.map((_,i)=>[Math.random(),i]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);save();drawMoves()};
+$('cuts').innerHTML=S.cuts.map((c,i)=>`<div class="cut"><b>${i*6}–${i*6+6}초</b><input type="text" id="c${i}-0" aria-label="${i+1}번째 컷 카메라" value="${esc(c[0])}"><input type="text" id="c${i}-1" aria-label="${i+1}번째 컷 움직임" value="${esc(c[1])}"></div>`).join('');
+$('cuts').oninput=e=>{const[a,b]=e.target.id.slice(1).split('-');S.cuts[a][b]=e.target.value;save()};
+
+/* 기록 */
+const drawQ=()=>{const l=S.log[S.who]||{};$('qs').innerHTML=qs.map(([k,q])=>`<label class="f" for="q-${k}">${q}<textarea id="q-${k}">${esc(l[k]||'')}</textarea></label>`).join('');$('out').innerHTML=''};
+$('who').onchange=e=>{S.who=+e.target.value;save();drawQ()};
+$('qs').oninput=e=>{(S.log[S.who]??={})[e.target.id.slice(2)]=e.target.value;save()};
+$('copy').onclick=async()=>{const l=S.log[S.who]||{},t=`홍대 댄스필름 크루 진로 기록 (2027.1.6.)\n${nm(S.who)} · ${roles[S.order[S.who]][0]}\n\n`+qs.map(([k,q])=>`${q}\n${l[k]||'(아직 쓰지 않음)'}`).join('\n\n');
+ try{await navigator.clipboard.writeText(t);toast('기록을 복사했습니다')}catch(e){$('out').innerHTML='<textarea id="copytext" readonly aria-label="복사할 기록" style="min-height:240px"></textarea>';$('copytext').value=t;$('copytext').select();toast('아래 글을 길게 눌러 복사하세요')}};
+
+/* 선생님 */
+$('pre').innerHTML=pre.map((t,i)=>ck('pre'+i,t)).join('');$('safe').innerHTML=safe.map((t,i)=>ck('safe'+i,t)).join('');
+document.addEventListener('change',e=>{if(e.target.type==='checkbox'){S.ck[e.target.id]=e.target.checked;save()}});
+const drawCounts=()=>{$('counts').innerHTML=S.counts.length?'<ul>'+S.counts.map(c=>`<li>${esc(c)}</li>`).join('')+'</ul>':'<p>아직 기록이 없습니다. 11시 정문에서 첫 확인을 하세요.</p>'};
+$('count').onclick=()=>{const c=cur();S.counts.push(new Date().toLocaleString('ko-KR',{month:'long',day:'numeric',hour:'numeric',minute:'2-digit'})+(c>=0?' · '+stops[c][2]:'')+' · 5명');save();drawCounts()};
+$('undo').onclick=()=>{S.counts.pop();save();drawCounts()};
+const won=n=>n.toLocaleString('ko-KR')+'원';
+$('bud').innerHTML=bud0.map((b,i)=>`<tr><td>${b[0]}</td><td><input type="number" min="0" step="500" id="b${i}-0" aria-label="${b[0]} 단가" value="${+S.bud[i][0]}"></td><td><input type="number" min="0" id="b${i}-1" aria-label="${b[0]} 수량" value="${+S.bud[i][1]}"></td><td id="t${i}"></td></tr>`).join('');
+const calc=()=>{let s=0;S.bud.forEach((b,i)=>{const t=b[0]*b[1];s+=t;$('t'+i).textContent=won(t)});$('sum').textContent='모두 '+won(s)};
+$('bud').oninput=e=>{const[a,b]=e.target.id.slice(1).split('-');S.bud[a][b]=Math.max(0,+e.target.value||0);save();calc()};
+
+/* 화면 전환 */
+const tabs=['course','crew','make','log','teacher'];
+const go=first=>{const h=location.hash.slice(1),t=tabs.includes(h)?h:'course';tabs.forEach(x=>$('p-'+x).hidden=x!==t);
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(t!=='make'&&timer)stop();if(first!==true){const y=document.querySelector('main').offsetTop-document.querySelector('nav').offsetHeight;if(scrollY>y)scrollTo(0,y)}};
+addEventListener('hashchange',go);
+drawRoles();drawWho();drawGrid();drawMoves();drawQ();drawCounts();calc();go(true);
+}
+</script>
+</body>
+</html>
