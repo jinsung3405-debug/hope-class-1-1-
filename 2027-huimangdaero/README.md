@@ -13,7 +13,7 @@
 ## Vercel 배포
 
 1. Vercel에서 **Add New → Project**로 이 저장소를 가져옵니다.
-2. **Root Directory**를 `camp`로, **Framework Preset**을 `Other`로 정합니다.
+2. **Root Directory**를 `2027-huimangdaero`로, **Framework Preset**을 `Other`로 정합니다.
 3. **Environment Variables**에 아래 값을 넣고 배포합니다.
 
 | 이름 | 값 |
