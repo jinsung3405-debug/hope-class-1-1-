@@ -1,0 +1,39 @@
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0f0e);--ink:light-dark(#1c1110,#fff1ec);--soft:light-dark(#ffe9e3,#3a1c18);--line:light-dark(#dcbdb5,#6b3a33);--mute:light-dark(#6b4a44,#dcb0a6);--red:#d92b1f;--redtext:light-dark(#b81f14,#ff8d7e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,time{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,6.4vw,52px)}h1 small{display:block;text-wrap:balance;font-size:clamp(21px,3.4vw,30px);line-height:1.25;margin-bottom:6px}h2{font-size:clamp(26px,4vw,34px);margin-bottom:16px}h3{font-size:18px;line-height:1.35;margin:0}p{margin:0}
+a{color:var(--redtext);text-underline-offset:3px}:focus-visible{outline:3px solid #ffd23c;outline-offset:2px}
+.in{max-width:1160px;margin:auto;padding-inline:max(5vw,16px)}
+header{background:var(--red);color:#fff;overflow:hidden}header .in{padding-top:clamp(24px,4vw,48px)}
+header p{margin-top:10px;font-size:17px}
+#now{display:inline-block;margin-top:14px;background:#ffd23c;color:#1c1110;font-weight:700;padding:8px 14px;border-radius:6px}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center}
+.five svg{display:block;width:100%;height:clamp(120px,24vw,260px);fill:none;stroke:currentColor;stroke-width:21;stroke-linecap:round;stroke-linejoin:round}
+circle.h{fill:currentColor;stroke:none}.five ellipse{fill:#a81a11;stroke:none}
+.floor{background:#a81a11;padding-bottom:18px}.floor .in{padding-top:0}
+.floor b{display:block;font-size:clamp(16px,2.4vw,22px)}.floor small{display:block;font-size:13px;line-height:1.35}
+.lead{border-top:1px solid #d9756c;margin-top:16px;padding-top:12px;font-weight:700}
+nav{position:sticky;top:0;z-index:5;background:var(--ink)}
+nav .in{display:flex}nav a{flex:1;max-width:240px;text-align:center;padding:14px 4px;font-weight:700;color:var(--bg);text-decoration:none;border-bottom:4px solid transparent}
+nav a[aria-current]{background:var(--bg);color:var(--ink);border-color:var(--red)}
+[hidden]{display:none!important}
+dl{margin:0}dl div{display:grid;grid-template-columns:74px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}dt{font-weight:700;color:var(--redtext)}dd{margin:0}
+.big{font-size:18px;margin-bottom:20px}.btn{display:inline-block;background:var(--red);color:#fff;font-weight:700;padding:13px 20px;border-radius:8px;text-decoration:none;margin:0 8px 10px 0}
+.btn.alt{background:var(--soft);color:var(--ink)}
+.card{background:var(--soft);border-radius:10px;padding:22px}.card ul{margin:10px 0 0;padding-left:1.2em}.card li{display:list-item;padding:5px 0;border:0}
+footer{background:var(--red);color:#fff;text-align:center;font-weight:700;padding:22px 16px}
+main{padding-block:clamp(28px,4vw,52px);display:grid;gap:36px 56px}
+@media(min-width:880px){main{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start}}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:74px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+li.on{background:var(--soft);margin-inline:-12px;padding-inline:12px;border-radius:10px}
+time{font-size:25px;color:var(--redtext)}li p{color:var(--mute);font-size:15px;margin-top:2px}li .why{color:var(--ink);font-size:16px;margin-top:6px}.why b{color:var(--redtext)}
+#map{display:block;width:100%;background:var(--soft);border-radius:10px}
+#map text{font:700 14px "Noto Sans KR",sans-serif;fill:var(--ink);stroke:var(--soft);stroke-width:4px;paint-order:stroke}#map .no{fill:#fff;stroke:none;text-anchor:middle}
+.src{font-size:13px;color:var(--mute);margin-top:8px}
+#gate{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}#gate label{font-weight:700}
+#gate input{font-family:inherit;font-size:16px;width:150px;min-height:44px;padding:8px 12px;border:0;border-radius:8px;background:#fff;color:#1c1110}
+.floor button{font-family:inherit;font-size:16px;font-weight:700;min-height:44px;padding:8px 16px;border:0;border-radius:8px;background:#ffd23c;color:#1c1110;cursor:pointer}
+#hide{margin-top:12px}#msg{margin-top:8px}#msg:empty{display:none}
