@@ -3,325 +3,89 @@
 <head>
 <meta charset="utf-8">
 <title>홍대 댄스필름 크루</title>
-<meta name="claude:search" content="중학교 1학년 댄스부 학생 5명과 인솔교사 2명의 진로체험 하루 코스 웹앱. 11시 홍대에서 브랜드 매장, 안무가 진로 대화, 버스킹, 1984를 거쳐 19시 대학로 뮤지컬 빨래까지의 일정과 실제 도로 위에 그린 도보 지도, 직업 역할 뽑기, 8카운트 비트메이커, 안무 카드와 콘티, 진로 기록장, 교사용 예약·안전·예산 점검을 담았다. 빨간 바탕에 춤추는 다섯 사람이 그려진 현장체험학습 일정표.">
+<meta name="claude:search" content="2027년 1월 6일 홍대 진로체험의 코스와 인솔교사, 학생 명단만 담은 한 장짜리 일정표. 11시 홍익대 정문에서 19시 대학로 유니플렉스 2관까지 시간대별 장소와 도보 지도를 보여 준다. 빨간 바탕에 춤추는 다섯 사람이 그려져 있다.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0f0e);--ink:light-dark(#1c1110,#fff1ec);--soft:light-dark(#ffe9e3,#3a1c18);--line:light-dark(#dcbdb5,#6b3a33);--mute:light-dark(#6b4a44,#dcb0a6);--red:#d92b1f;--redtext:light-dark(#b81f14,#ff8d7e);--sun:#ffd23c}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0f0e);--ink:light-dark(#1c1110,#fff1ec);--soft:light-dark(#ffe9e3,#3a1c18);--line:light-dark(#dcbdb5,#6b3a33);--mute:light-dark(#6b4a44,#dcb0a6);--red:#d92b1f;--redtext:light-dark(#b81f14,#ff8d7e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
-h1,h2,.big{font-family:"Black Han Sans","Noto Sans KR","Apple SD Gothic Neo",sans-serif;font-weight:400;line-height:1.1;margin:0}
-h1{font-size:clamp(34px,6.4vw,52px)}h2{font-size:clamp(26px,4vw,36px)}
-h3{font-size:18px;line-height:1.35;margin:0}p{margin:0;max-width:66ch}ul{margin:0;padding-left:1.2em}
-a{color:var(--redtext);text-underline-offset:3px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,time{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,6.4vw,52px)}h2{font-size:clamp(26px,4vw,34px);margin-bottom:16px}h3{font-size:18px;line-height:1.35;margin:0}p{margin:0}
+a{color:var(--redtext);text-underline-offset:3px}:focus-visible{outline:3px solid #ffd23c;outline-offset:2px}
 .in{max-width:1160px;margin:auto;padding-inline:max(5vw,16px)}
-header{background:var(--red);color:#fff;overflow:hidden}
-header .in{padding-top:clamp(24px,4vw,48px)}
+header{background:var(--red);color:#fff;overflow:hidden}header .in{padding-top:clamp(24px,4vw,48px)}
 header p{margin-top:10px;font-size:17px}
-#now{display:inline-block;margin-top:16px;background:var(--sun);color:#1c1110;font-weight:700;padding:8px 14px;border-radius:6px}
-.crew{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:12px}
-.crew svg{display:block;width:100%;height:clamp(130px,27vw,290px);fill:none;stroke:currentColor;stroke-width:21;stroke-linecap:round;stroke-linejoin:round}
-.crew circle{fill:currentColor;stroke:none}.crew ellipse{fill:#a81a11;stroke:none}
-.floor{background:#a81a11}
-.floor .in{padding-block:0 14px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;font-weight:700;font-size:clamp(13px,2vw,18px)}
-nav{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg)}
-nav .in{display:grid;grid-template-columns:repeat(5,1fr);padding-inline:max(0px,min(5vw,(100vw - 1040px)/2))}
-nav a{color:inherit;text-decoration:none;text-align:center;padding:14px 2px;font-weight:700;font-size:clamp(14px,2vw,16px);border-bottom:4px solid transparent}
-nav a[aria-current]{border-color:var(--red);background:var(--bg);color:var(--ink)}
-section{padding-block:clamp(28px,4vw,52px)}section[hidden]{display:none}
-.lead{margin:10px 0 24px;color:var(--mute)}
-.route{display:grid;gap:20px 40px;margin-bottom:32px}#map{display:block;width:100%;background:var(--soft);border-radius:10px}#map text{font:700 14px "Noto Sans KR",sans-serif;fill:var(--ink);stroke:var(--soft);stroke-width:4px;paint-order:stroke}#map .no{fill:#fff;stroke:none;text-anchor:middle}#map .rd{font-weight:400;font-size:13px;fill:var(--mute)}#legs{list-style:none;margin:10px 0 14px;padding:0}#legs li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 14px;padding:10px 0;border-top:1px solid var(--line)}#legs a{padding-block:2px}
-@media(min-width:820px){.route{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
-.stop{display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 20px;padding-block:22px;border-top:1px solid var(--line)}
-.stop time{font-family:"Black Han Sans",sans-serif;font-size:28px;line-height:1.1;color:var(--redtext)}
-.stop time small{display:block;font:14px/1.6 "Noto Sans KR",sans-serif;color:var(--mute)}
-.stop.on{background:var(--soft);margin-inline:-14px;padding-inline:14px;border-radius:10px}
-.stop p{margin-top:6px}.job{color:var(--mute);font-size:15px}
-label.ck{display:flex;gap:10px;align-items:flex-start;padding:10px 0;cursor:pointer;min-height:44px}
-input[type=checkbox]{appearance:none;flex:none;width:24px;height:24px;margin:1px 0 0;border:2px solid var(--redtext);border-radius:5px;background:var(--bg)}
-input[type=checkbox]:checked{background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='4'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E")}
-input:checked+span{color:var(--mute)}
-@media(min-width:820px){.stop{grid-template-columns:110px minmax(0,1.15fr) minmax(0,1fr);gap:4px 32px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px 48px}}
-@media(max-width:819px){.stop .todo{grid-column:2}}
-button,.btn{font-family:inherit;font-size:16px;font-weight:700;line-height:1.2;min-height:46px;padding:10px 18px;border:0;border-radius:8px;background:var(--red);color:#fff;cursor:pointer}
-button.alt{background:var(--soft);color:var(--ink)}
-:focus-visible{outline:3px solid var(--sun);outline-offset:2px;box-shadow:0 0 0 2px #1c1110}
-input[type=text],input[type=number],textarea,select{font-family:inherit;font-size:16px;line-height:1.4;width:100%;min-height:46px;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
-textarea{min-height:92px;resize:vertical}
-.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-block:16px}
-.role{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 28px;padding-block:20px;border-top:1px solid var(--line)}
-@media(min-width:720px){.role{grid-template-columns:200px minmax(0,1fr)}}
-.role b.big{font-size:24px;display:block;margin-bottom:8px}
-.beat{background:var(--red);color:#fff}
-.beat .lead{color:#fff}
-#grid{display:grid;grid-template-columns:52px repeat(8,minmax(0,1fr));gap:5px;max-width:860px;align-items:center;font-weight:700;font-size:14px}
-#grid button{padding:0;min-height:46px;background:#a81a11;border-radius:6px}
-#grid button[aria-pressed=true]{background:var(--sun)}
-#grid .hit{box-shadow:inset 0 0 0 3px #fff}
-#grid i{font:22px/1 "Black Han Sans",sans-serif;text-align:center;opacity:.75}#grid i.hit{opacity:1;color:var(--sun);box-shadow:none}
-.beat button{background:#fff;color:#1c1110}.beat label{font-weight:700;display:flex;align-items:center;gap:10px}
-input[type=range]{accent-color:var(--sun);width:170px;height:44px}
-#moves{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-#moves button{background:var(--soft);color:var(--ink);text-align:left;padding:16px;min-height:130px;font-weight:500;line-height:1.45;display:block}
-#moves b{display:block;font:22px/1.2 "Black Han Sans",sans-serif;color:var(--redtext);margin-bottom:6px}
-.cut{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 14px;padding-block:16px;border-top:1px solid var(--line)}
-@media(min-width:720px){.cut{grid-template-columns:110px 1fr 1.4fr;align-items:center}}
-.gap{margin-top:44px}
-.f{display:grid;gap:6px;margin-block:14px;font-weight:700}.f input,.f textarea,.f select{font-weight:400}
-table{width:100%;border-collapse:collapse;max-width:760px}td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}th{font-size:14px}td:last-child,th:last-child{text-align:right;white-space:nowrap}table input[type=number]{max-width:110px;padding-inline:6px;appearance:textfield}td:nth-child(2){width:86px}td:nth-child(3){width:54px}
-.sum{font-size:28px;margin-top:14px}
-.list>div{padding-block:16px;border-top:1px solid var(--line)}.list p{margin-top:4px}
-#toast{position:fixed;inset:auto 16px 20px;margin:auto;width:fit-content;max-width:90%;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:8px;font-weight:700;z-index:9}#toast:empty{display:none}
-#out{margin-top:12px}
-footer{background:var(--red);color:#fff;padding-block:24px;font-size:15px}
-@media(prefers-reduced-motion:no-preference){.crew g{animation:b 1.2s ease-in-out infinite alternate}.crew svg:nth-child(even) g{animation-delay:-.6s}@keyframes b{to{transform:translateY(-7px)}}}
+#now{display:inline-block;margin-top:14px;background:#ffd23c;color:#1c1110;font-weight:700;padding:8px 14px;border-radius:6px}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center}
+.five svg{display:block;width:100%;height:clamp(120px,24vw,260px);fill:none;stroke:currentColor;stroke-width:21;stroke-linecap:round;stroke-linejoin:round}
+circle.h{fill:currentColor;stroke:none}.five ellipse{fill:#a81a11;stroke:none}
+.floor{background:#a81a11;padding-bottom:18px}.floor .in{padding-top:0}
+.floor b{display:block;font-size:clamp(16px,2.4vw,22px)}.floor small{display:block;font-size:13px;line-height:1.35}
+.lead{border-top:1px solid #d9756c;margin-top:16px;padding-top:12px;font-weight:700}
+main{padding-block:clamp(28px,4vw,52px);display:grid;gap:36px 56px}
+@media(min-width:880px){main{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start}}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:74px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+li.on{background:var(--soft);margin-inline:-12px;padding-inline:12px;border-radius:10px}
+time{font-size:25px;color:var(--redtext)}li p{color:var(--mute);font-size:15px;margin-top:2px}
+#map{display:block;width:100%;background:var(--soft);border-radius:10px}
+#map text{font:700 14px "Noto Sans KR",sans-serif;fill:var(--ink);stroke:var(--soft);stroke-width:4px;paint-order:stroke}#map .no{fill:#fff;stroke:none;text-anchor:middle}
+.src{font-size:13px;color:var(--mute);margin-top:8px}
 </style>
 </head>
 <body>
-<header><div class="in">
-<h1>홍대 댄스필름 크루</h1>
-<p>2027년 1월 6일 수요일, 오전 11시 홍익대 정문에서 시작해 브랜드 공간을 보고 안무가를 만나 거리에서 춤춘 뒤, 저녁 7시 대학로 유니플렉스 2관에 도착합니다. 다섯 명이 다섯 직업을 맡아 30초 댄스필름도 찍습니다.</p>
-<div id="now" role="status">11:00 홍익대 정문 집결</div>
-<div class="crew" id="dancers" aria-hidden="true"></div>
-</div>
-<div class="floor"><div class="in"><span>안무가</span><span>음악 PD</span><span>영상감독</span><span>스타일</span><span>기획자</span></div></div>
+<header>
+<div class="in"><h1>홍대 댄스필름 크루</h1><p>2027년 1월 6일 수요일, 11시 홍익대 정문에서 만나요</p><div id="now" role="status">11:00 홍익대 정문 집결</div>
+<div class="five" id="dancers" aria-hidden="true"></div></div>
+<div class="floor"><div class="in"><div class="five" id="team"></div><p class="lead" id="lead"></p></div></div>
 </header>
-<nav aria-label="메뉴"><div class="in"><a href="#course">코스</a><a href="#crew">역할</a><a href="#make">만들기</a><a href="#log">기록</a><a href="#teacher">선생님</a></div></nav>
-<main>
-<section id="p-course"><div class="in">
-<h2>브랜드를 읽고, 안무가를 만나고, 거리에서 춤추기</h2>
-<p class="lead">미션을 마칠 때마다 체크하세요. 당일에는 지금 있어야 할 곳이 표시됩니다. 시간에는 다음 장소까지 걷는 시간이 들어 있습니다.</p>
-<div class="route"><svg id="map" role="img" aria-label="홍익대 정문에서 홍대입구역까지 여덟 곳을 잇는 도보 경로 지도"></svg><div><h3>홍대에서 걷는 길, 모두 약 3.7km</h3><ol id="legs"></ol><p class="job">도로와 위치: © OpenStreetMap contributors, Overture Maps Foundation(2026년 12월). 거리는 도로를 따라 잰 값이고, 시간은 단체 걸음과 신호를 생각해 1분에 50m로 계산했습니다. 길 찾기는 카카오맵에서 다시 확인하세요.</p></div></div>
-<div id="stops"></div>
-</div></section>
-
-<section id="p-crew" hidden><div class="in">
-<h2>오늘 나의 직업</h2>
-<p class="lead">이름이나 별명을 적고 역할을 섞어 보세요. 춤은 다섯 명 모두 춥니다. 역할은 작품에서 책임지는 일입니다.</p>
-<div class="row"><button id="shuffle">역할 섞기</button></div>
-<div id="roles"></div>
-</div></section>
-
-<section id="p-make" hidden style="padding-top:0">
-<div class="beat"><div class="in" style="padding-block:clamp(28px,4vw,52px)">
-<h2>우리 크루 비트</h2>
-<p class="lead">한 칸이 춤의 한 카운트입니다. 직접 만든 비트로 찍으면 영상에 남의 음원을 쓰지 않아도 됩니다.</p>
-<div id="grid"></div>
-<div class="row"><button id="play">재생</button><button id="clear">비우기</button><label for="bpm">빠르기 <input type="range" id="bpm" min="70" max="140"><span id="bpmv"></span></label></div>
-<div class="row" id="presets"></div>
-</div></div>
-<div class="in">
-<div class="gap"><h2>8카운트 안무 카드</h2>
-<p class="lead">카드 한 장이 2카운트입니다. 마음에 들지 않는 카드는 눌러서 그 장만 바꾸세요.</p>
-<div id="moves"></div><div class="row"><button id="draw">네 장 새로 뽑기</button></div></div>
-<div class="gap"><h2>30초 콘티</h2>
-<p class="lead">6초씩 다섯 컷입니다. 예시를 지우고 우리 장면으로 고쳐 쓰세요.</p>
-<div id="cuts"></div></div>
-</div></section>
-
-<section id="p-log" hidden><div class="in">
-<h2>진로 기록장</h2>
-<p class="lead">다섯 명이 번갈아 씁니다. 이름을 고르면 각자의 기록이 열립니다.</p>
-<label class="f" for="who">누구의 기록인가요?<select id="who"></select></label>
-<div class="two" id="qs"></div>
-<div class="row"><button id="copy">이 기록 복사하기</button></div>
-<div id="out"></div>
-<div class="gap"><h2>안무가와 보내는 한 시간</h2>
-<p class="lead">신영준 님은 무용단 와이낫의 예술감독이고 공연영상 분야 박사입니다. 산티아고 순례길을 걸은 경험으로 만든 댄스필름 〈부엔 카미노〉가 2025년 여러 해외 영화제에서 상을 받았습니다. 만나기 전에 <a href="https://www.instagram.com/shin_youngjun/">인스타그램</a>과 <a href="https://filmfreeway.com/BUENCAMINO001">작품 소개</a>를 함께 보세요.</p>
-<div class="list two">
-<div><h3>3시: 서로 소개하기(10분)</h3><p>이름과 요즘 좋아하는 것을 한 가지씩 말합니다.</p></div>
-<div><h3>3시 10분: 안무가의 길(20분)</h3><p>어떻게 춤을 시작했고, 무대에서 영화로 넓혀 갔는지 듣습니다.</p></div>
-<div><h3>3시 30분: 우리의 질문(20분)</h3><p>다섯 명이 하나씩 묻습니다. 한 사람에 4분입니다.</p></div>
-<div><h3>3시 50분: 콘티 조언(10분)</h3><p>30초 콘티를 보여 드리고 바꿀 점 하나를 받습니다.</p></div>
-</div>
-<h3 style="margin-top:24px">질문 예시</h3>
-<ul><li>또래상담: 춤으로 마음을 표현하거나 위로한 적이 있으신가요?</li><li>또래상담: 함께 춤추는 사람들과 다툼이 생기면 어떻게 푸시나요?</li><li>댄스반: 춤을 직업으로 정한 순간과 그만두고 싶었던 순간은 언제였나요?</li><li>댄스반: 걷기 같은 평범한 경험을 어떻게 춤으로 바꾸시나요?</li><li>댄스반: 무대에서 추는 춤과 카메라 앞에서 추는 춤은 어떻게 다른가요?</li></ul></div>
-
-<div class="gap"><h2>일하는 분께 묻는 질문</h2>
-<p class="lead">바쁘지 않은지 먼저 여쭙고, 한 곳에서 하나만 묻습니다. 녹음과 촬영은 허락을 받습니다.</p>
-<ul><li>버스커: 관객이 없을 때는 어떻게 하시나요?</li><li>매장 직원: 이 공간에서 손님이 가장 오래 머무는 곳은 어디인가요?</li><li>제비다방: 공연할 팀은 어떻게 고르시나요?</li><li>1984: 어떤 책과 물건을 들여놓을지 어떻게 정하시나요?</li><li>누구에게나: 중학교 1학년으로 돌아간다면 무엇을 먼저 배우시겠어요?</li></ul></div>
-</div></section>
-
-<section id="p-teacher" hidden><div class="in">
-<h2>예약 전에는 코스가 확정되지 않습니다</h2>
-<p class="lead">아래 가격과 영업 정보는 2026년 12월에 웹에서 찾은 내용입니다. 전화로 확인한 것이 아니니 예약할 때 다시 물어보세요.</p>
-<p id="team" class="lead"></p>
-<div class="two"><div><h3>출발 전 할 일</h3><div id="pre"></div></div><div><h3>당일 지킬 일</h3><div id="safe"></div></div></div>
-
-<div class="gap"><h2>인원 확인</h2>
-<p class="lead">자리를 옮길 때마다 학생 5명을 직접 세고 누르세요. 누른 시각이 남습니다.</p>
-<div class="row"><button id="count">학생 5명 확인</button><button class="alt" id="undo">마지막 기록 취소</button></div><div id="counts"></div></div>
-
-<div class="gap"><h2>두 선생님의 역할 나누기</h2><div class="list two">
-<div><h3>30대 남자 선생님</h3><p>길 안내와 선두, 예약처 연락, 결제, 야외 촬영 때 차도 쪽에 서기.</p></div>
-<div><h3>50대 여자 선생님</h3><p>후미와 인원 확인, 탈의실·화장실 동행, 약과 건강 상태 확인, 매장과 카페에서 활동 기록.</p></div>
-<div><h3>조를 나눌 때</h3><p>학생 3명과 2명으로 나누고 선생님이 한 분씩 맡습니다. 학생과 교사가 단둘이 있는 상황은 만들지 않습니다.</p></div>
-<div><h3>아픈 학생이 생기면</h3><p>촬영을 멈추고 모두 실내로 옮깁니다. 한 분이 보호자·학교에 연락하고 다른 분이 나머지 학생과 함께 있습니다. 한 분이 병원에 가면 공연 관람은 취소하고 귀가합니다. 응급은 119, 범죄·실종은 112.</p></div>
-</div></div>
-
-<div class="gap"><h2>예약 후보</h2><div class="list">
-<div><h3>유가네 닭갈비 홍대2호점</h3><p><a href="https://yoogane.co.kr/store/find_a_store-view.html?bmain=view&amp;uid=149&amp;mode=1&amp;language=KOR">공식 매장 안내</a>의 전화는 02-323-0239. 여는 시간이 공식 안내는 11시, <a href="https://www.diningcode.com/profile.php?rid=HQcmrBmVJ6EN">다이닝코드</a>는 11시 30분으로 다릅니다. 두 시간 머물러도 되는지 물어보세요. 어울마당로 109에 다른 홍대점이 있으니 헷갈리지 마세요.</p></div>
-<div><h3>브랜드 매장 세 곳</h3><p><a href="https://www.gentlemonster.com/kr/en/stores/detail/779149630746412519">젠틀몬스터</a> 12~22시, 02-3144-0864. <a href="https://blueelephant.co/st2.html?cate_no=136&amp;display_group=1&amp;product_no=3726">블루엘리펀트 플래그십</a> 12~22시. <a href="https://kr.trip.com/moments/poi-ader-error-78728369/">아더에러</a>는 11시 또는 13시에 열어 21시까지로 안내가 엇갈려, 13시 30분 이후에 넣었습니다.</p></div>
-<div><h3>신영준 안무가</h3><p>아직 섭외되지 않았습니다. <a href="https://www.instagram.com/shin_youngjun/">인스타그램 메시지</a>나 <a href="https://whynotcompany.kr/">무용단 와이낫 홈페이지</a>로 문의하세요. 확답을 받기 전에는 학생들에게 확정된 일정으로 알리지 마세요. 어려우면 이 시간에 〈부엔 카미노〉 소개를 함께 보고 콘티를 다듬습니다.</p></div>
-<div><h3>제비다방</h3><p><a href="https://www.diningcode.com/profile.php?rid=ZrLG99VjYPGF">와우산로 24</a>, 11시 30분부터로 안내되어 있고 전화는 02-325-1969. 밤에는 술을 파는 공연장이 되므로 낮에만 들릅니다. 요즘 낮 영업을 하는지, 중학생이 들어가도 되는지, 8명이 한 시간 이야기할 자리가 있는지 꼭 확인하세요.</p></div>
-<div><h3>버스킹</h3><p>1월 평일 낮에 공연이 있다는 보장은 없습니다. 버스킹존에서 직접 공연하려면 신청이 필요합니다. <a href="https://www.mapo.go.kr/site/culture/stage/app_step_02?userChkBtn=Y">마포구 신청 페이지</a>는 사전 등록자만 받는다고 하고, <a href="https://www.mt.co.kr/policy/2026/08/09/2026080710313439558">신청제로 바뀐다는 보도</a>도 있습니다. 문의처는 02-3153-8663으로 안내되어 있습니다. 신청하지 않았다면 앰프 없이 통행을 막지 않는 곳에서 짧게 춥니다.</p></div>
-<div><h3>1984</h3><p><a href="https://www.facebook.com/1984culture/">동교로 194 혜원빌딩 1층</a>, 02-325-1984. 9시나 10시에 여는 것으로 안내되지만 최근 정보가 아닙니다. 지금도 영업하는지와 식사가 될 메뉴가 있는지 확인하세요.</p></div>
-<div><h3>뮤지컬 〈빨래〉</h3><p><a href="https://nol.yanolja.com/ticket/products/26007159">NOL 티켓 32차 프로덕션</a>, R석 77,000원, S석 55,000원. 수~금요일은 19시 30분으로 안내되지만 1월 6일 회차는 확인하지 못했습니다. 2013년생까지 관람할 수 있고 2014~2015년생은 성인 보호자와 1대1로 들어갑니다. 문의처는 02-928-3362로 안내되어 있습니다.</p><p>물어볼 것: 학생 할인, 늦게 도착했을 때 입장, 짐 보관.</p></div>
-</div></div>
-
-<div class="gap"><h2>날씨가 나쁘면</h2><p class="lead">비·눈·한파특보·미세먼지 나쁨이면 버스킹 관람을 빼고 실내에서 춤을 찍습니다. 전신거울이 있는 <a href="https://www.spacecloud.kr/space/17913">아트플랜트 홍대점 A룸</a>(최대 10명, 시간당 10,000원, 앰프 사용 불가)을 16시 30분부터 한 시간 빌리세요. 제비다방에서 레드로드까지 걷는 1.3km는 택시 두 대로 바꾸고 선생님이 한 분씩 탑니다.</p></div>
-
-<div class="gap"><h2>시간이 밀리면</h2><div class="list two"><div><h3>2시 15분까지 블루엘리펀트를 못 나왔다면</h3><p>젠틀몬스터를 15분으로 줄입니다. 2시 45분에는 매장을 나와야 3시 약속을 지킵니다. 더 늦으면 젠틀몬스터를 건너뜁니다.</p></div><div><h3>5시 50분은 넘기지 않기</h3><p>공연에 늦으면 들어가지 못할 수 있습니다. 이 시각이 되면 어디서든 홍대입구역으로 갑니다.</p></div></div></div>
-
-<div class="gap"><h2>예산 계산</h2><p class="lead">단가는 어림값입니다. 견적을 받으면 숫자를 바꾸세요. 교통비는 뺐습니다.</p>
-<table><thead><tr><th>항목</th><th>단가(원)</th><th>수량</th><th>합계</th></tr></thead><tbody id="bud"></tbody></table><p class="big sum" id="sum"></p></div>
-</div></section>
+<main class="in">
+<section><h2>오늘의 코스</h2><ol id="stops"></ol></section>
+<section><h2>걷는 길</h2><svg id="map" role="img" aria-label="홍익대 정문에서 홍대입구역까지 걷는 경로 지도"></svg><p class="src">홍대에서 모두 약 3.7km. © OpenStreetMap contributors, Overture Maps Foundation</p></section>
 </main>
-<footer><div class="in">체크와 기록은 이 기기의 브라우저에만 저장되고 다른 사람에게 보이지 않습니다. 휴대폰을 바꾸면 이어지지 않으니 기록은 복사해 두세요.</div></footer>
-<div id="toast" role="status"></div>
 <script>
 {
-const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const map=q=>'https://map.naver.com/p/search/'+encodeURIComponent(q);
-
+/* 명단은 공개 저장소에 두지 않습니다. [이름, 반, 동아리] */
+const MEMBERS=[],LEADERS='인솔교사 2명';
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+/* [시작, 끝, 장소, 할 일, 지도 검색어] */
 const stops=[
-['11:00','11:20','1. 홍익대학교 정문','와우산로 94','인원을 확인하고 역할을 뽑습니다. 크루 이름을 정하고 촬영 약속을 함께 읽습니다. 11시 20분에 닭갈비집으로 걷습니다.','기획자: 하루 계획과 약속 관리','홍익대학교 정문',['크루 이름 정하기','역할 뽑기','정문 앞에서 시작 사진 찍기'],'m0'],
-['11:20','13:30','2. 유가네 닭갈비','홍대2호점, 홍익로3길 32(예약 필요)','11시 30분부터 두 시간 머뭅니다. 볶음밥까지 먹은 뒤 만들기 탭에서 비트와 안무 카드를 고르고 콘티를 짭니다.','음악 PD·안무가: 비트와 8카운트 정하기','유가네닭갈비 홍대2호점',['알레르기와 매운맛 확인하기','비트 하나 완성하기','8카운트 안무 고르기','양치하고 화장실 다녀오기'],'yg'],
-['13:30','13:55','3. 아더에러 홍대 스페이스','와우산로21길 19-18','옷보다 먼저 공간을 봅니다. 색, 글자, 물건이 놓인 자리로 브랜드가 무엇을 말하는지 찾습니다.','브랜드 디자이너·패션 디자이너: 하나의 느낌을 끝까지 지키기','아더에러 홍대',['이 브랜드를 단어 3개로 말하기','우리 크루의 색 2가지 정하기'],'ad'],
-['13:55','14:15','4. 블루엘리펀트','홍대 플래그십, 잔다리로2길 22','안경을 써 보며 얼굴과 춤에 어울리는 스타일을 고릅니다. 다음에 갈 젠틀몬스터와 무엇이 다른지 비교할 준비를 합니다.','스타일리스트·상품 기획자: 누구에게 무엇을 팔지 정하기','블루엘리펀트 홍대 플래그십',['크루에게 어울리는 안경 하나씩 추천하기','가격과 진열 방식 살펴보기'],'be'],
-['14:15','14:45','5. 젠틀몬스터','홍대 플래그십, 독막로7길 54','안경 가게에 왜 큰 조형물이 있는지 생각해 봅니다. 층마다 눈길이 가는 순서를 따라가며 영상 구도의 힌트를 얻습니다.','공간 디자이너·키네틱 아티스트·영상감독: 기억에 남는 장면 만들기','젠틀몬스터 홍대 플래그십스토어',['가장 놀란 장면 하나 고르기','블루엘리펀트와 다른 점 2가지 말하기'],'gm'],
-['14:45','16:05','6. 제비다방에서 안무가 만나기','와우산로 24, 상수역 근처(섭외·예약 필요)','3시부터 4시까지 무용단 와이낫의 신영준 예술감독에게 진로 이야기를 듣습니다. 춤을 영화로 만드는 분이라 우리 댄스필름 콘티도 보여 드립니다. 장소는 낮에는 카페, 밤에는 공연장이 되고, 이름은 작가 이상의 다방 제비에서 왔습니다.','안무가·예술감독·댄스필름 감독: 춤으로 살아가는 여러 길','제비다방',['준비한 질문 하나씩 하기','콘티에 조언 하나 받아 고치기','고맙다는 인사 전하기','화장실 다녀오기'],'mt'],
-['16:05','17:05','7. 레드로드 버스킹과 우리 춤','어울마당로 141-1 주변','4시 30분쯤 도착합니다. 안무가에게 들은 조언을 바로 춤에 넣어 봅니다. 버스킹을 보고, 자리가 비면 우리 크루의 춤을 추며 다섯 컷을 찍습니다. 공연이 없으면 바로 춤과 촬영을 합니다.','버스커·안무가·촬영감독: 거리의 관객 만나기','홍대 레드로드 버스킹',['공연자가 관객을 모으는 방법 찾기','8카운트 함께 추기','다섯 컷 찍기','지나가는 사람 얼굴이 나왔는지 확인하기'],'bk'],
-['17:05','17:50','8. 1984','동교로 194, 출판사가 만든 카페 겸 서점','책과 물건을 함께 파는 까닭을 살펴보고, 빵과 음료로 가벼운 저녁을 먹습니다. 가장 좋은 컷을 고르고 진로 기록을 시작합니다. 5시 50분에 반드시 나옵니다.','편집자·출판 기획자·북 디자이너: 생각을 물건으로 만들기','1984 동교로 194',['표지가 좋은 책 한 권 고르고 이유 말하기','가장 좋은 컷 고르기','저녁 든든히 먹기'],'nb'],
-['17:50','19:00','대학로로 이동','홍대입구역 2호선, 동대문역사문화공원역에서 4호선','혜화역에서 내려 걸어갑니다. 퇴근 시간이라 두 조로 붙어 타고, 타기 전과 내린 뒤에 인원을 셉니다. 지하철 시간은 어림값이라 여유를 두었습니다.','공연기획자: 모두를 제시간에 데려가기','혜화역',['짐 확인하기','두 조로 나눠 타기'],'mv'],
-['19:00','19:30','대학로 유니플렉스 2관','대학로12길 64','7시까지 도착해 표를 받습니다. 7시 30분 공연 전에 화장실에 다녀오고 자리에 앉습니다.','하우스 매니저: 관객을 안전하게 맞이하기','대학로 유니플렉스',['학생증 꺼내기','화장실 다녀오기','휴대폰 끄기'],'hy'],
-['19:30','22:15','뮤지컬 〈빨래〉','165분, 쉬는 시간 15분 포함','서울에서 살아가는 이웃들의 이야기입니다. 노래와 춤만이 아니라 조명, 소리, 무대 전환을 맡은 사람들도 찾아봅니다. 공연 중에는 촬영하지 않습니다.','뮤지컬 배우·안무감독·무대감독·조명·음향','대학로 유니플렉스',['무대 뒤 직업 3가지 찾기','가장 기억나는 움직임 하나 고르기'],'pl'],
-['22:15','22:30','혜화역 해산','안전한 귀가','밤이 늦어 혼자 돌아가지 않습니다. 보호자를 만나거나 미리 정한 방법으로 귀가하고, 모두 집에 도착할 때까지 두 선생님이 연락을 받습니다.','공연기획자: 끝까지 책임지는 마무리','혜화역',['짐 확인하기','보호자에게 연락하기','집에 도착하면 선생님께 알리기'],'bye']];
-
-const roles=[
-['안무가','몸으로 이야기를 만드는 사람','안무 카드를 8카운트로 잇고, 모두가 할 수 있는 동작으로 고칩니다. 대형도 정합니다.','함께 볼 직업: 댄서, 댄스 강사, 뮤지컬 안무감독, 무용치료사'],
-['음악 PD','춤의 박자를 만드는 사람','비트를 만들고 빠르기를 정합니다. 촬영 때 재생과 카운트를 맡습니다.','함께 볼 직업: 작곡가, 음향 엔지니어, DJ, 게임 사운드 디자이너'],
-['영상감독','춤을 화면으로 옮기는 사람','콘티를 완성하고 카메라 위치와 촬영 순서를 정합니다. 편집을 이끕니다.','함께 볼 직업: 촬영감독, 영상 편집자, 모션그래픽 디자이너'],
-['스타일리스트','크루의 첫인상을 만드는 사람','크루의 색 두 가지로 옷과 소품을 맞춥니다. 춤추기 편하고 따뜻한지도 봅니다.','함께 볼 직업: 의상 디자이너, 메이크업 아티스트, 무대미술가'],
-['공연기획자','모두가 제시간에 움직이게 하는 사람','시간을 알리고 사진 동의를 확인합니다. 영상의 제목을 정하고 공연장 예절을 챙깁니다.','함께 볼 직업: 매니저, 무대감독, 축제 기획자, 홍보 담당자']];
-
-const moves=[['횡단보도','한 발씩 크게 건너듯 옆으로 두 걸음'],['간판 불빛','손바닥을 접었다가 활짝 펴기'],['지하철 문','두 팔을 가운데서 양옆으로 열기'],['버스킹 기타','허리 옆에서 줄을 튕기며 무릎 튕기기'],['골목 모퉁이','어깨부터 반 바퀴 돌기'],['그래피티','팔 전체로 큰 곡선 그리기'],['붉은 길','한 발을 앞으로 밀고 천천히 끌어오기'],['바람 부는 날','몸통을 좌우로 크게 흔들기'],['셔터 소리','빠르게 포즈 하나, 멈춤'],['계단','무릎을 굽혀 세 단 내려갔다가 올라오기'],['비둘기','목을 앞뒤로 두 번, 어깨는 고정'],['떡볶이 냄비','두 손으로 원을 저으며 골반 돌리기'],['헤드폰','한 손을 귀에 대고 고개로 박자 타기'],['친구 발견','멀리 손을 뻗고 가볍게 점프'],['엘리베이터','가슴을 위아래로 한 번씩 움직이기'],['핫팩','손을 비비다가 앞으로 밀어내기']];
-const cuts0=[['홍대 거리 전체','멀리서 다섯 명이 걸어 들어온다'],['발만 가까이','다섯 명의 발이 같은 박자에 멈춘다'],['정면, 허리 위','8카운트 안무를 함께 춘다'],['옆에서 따라가기','한 명씩 자기 동작을 보여 준다'],['낮은 곳에서 위로','다섯 명이 모여 마지막 포즈']];
-const tracks=['쿵','짝','츠','뿅'];
-const presets={'걷는 비트':[96,'10001000','00100010','11111111','00000001'],'힙합':[88,'10010100','00100010','10111011','00010000'],'신나게':[124,'11111111','00100010','01010101','10010010']};
-const qs=[['best','오늘 가장 몰입한 순간은 언제였나요?'],['role','내가 맡은 직업에서 재미있던 점과 어려웠던 점은?'],['help','우리 크루에 내가 보탠 것은 무엇인가요?'],['mentor','안무가에게 들은 말 가운데 가장 기억에 남는 것과 그 까닭은?'],['stage','〈빨래〉에서 찾은 무대 뒤 직업과 그 일이 장면을 어떻게 바꿨는지 써 보세요.'],['next','더 알아보고 싶은 직업과 이번 방학에 해 볼 일 하나는?']];
-const pre=['학교에 체험학습 계획을 내고 방학·출결 처리 확인하기','보호자 참가 동의와 촬영 동의 따로 받기','알레르기·복용약·부상 여부 확인하기','보험 적용 범위를 학교에 확인하기',['busk','버스킹존 신청 방법과 등록 필요 여부를 마포구청에 확인하기'],['book3','유가네 7명 자리를 두 시간 예약하고, 제비다방과 1984에 7명 방문 알리기'],['ment','신영준 안무가에게 날짜·시간·장소·사례비를 문의하고 확답받기'],['ext','외부 강사를 만날 때 필요한 절차와 서류를 학교에 확인하기'],['shop','매장 세 곳에 중학생 7명 관람과 촬영이 되는지 묻기'],'같은 요일 같은 시간에 답사하기','비상연락망을 두 선생님 모두 종이로 지니기','준비물 안내: 여벌 상의, 운동화, 물, 보조배터리, 핫팩',['tix','1월 6일 7시 30분 회차 확인하고 〈빨래〉 7석 예매하기'],['age','학생 출생연도 확인하기. 2014년생은 성인 보호자가 1명당 1명 필요'],['id','학생증 등 생년월일 증빙 챙기게 하기'],['late','밤 10시 30분 해산 동의와 귀가 방법을 보호자마다 받기']];
-const safe=['학생 혼자 움직이지 않기. 화장실도 짝과 함께','차가 다니는 길에서는 촬영하지 않기','탈의실·화장실에서는 휴대폰 꺼내지 않기','동의 없는 얼굴은 찍지도 올리지도 않기','영상은 크루 안에서만 보고 공개는 보호자 동의 후 하기','길거리 캐스팅이나 연락처 요구는 바로 선생님께 알리기','길을 잃으면 그 자리에서 전화하고 가까운 가게 안에서 기다리기',['sub','지하철을 놓친 학생은 그 승강장에서 기다리고, 먼저 탄 선생님이 연락해 데리러 가기'],['mcon','안무가와의 연락은 선생님을 통해서만 하고, 진로 대화 내내 선생님이 함께 있기']];
-const bud0=[['유가네 점심',14000,7],['제비다방 음료',7000,8],['1984 가벼운 저녁',11000,7],['간식·핫팩',3000,7],['〈빨래〉 S석',55000,7],['안무가 사례비(협의)',0,1]];
-
-/* 명단은 공개 저장소에 두지 않습니다. [이름, 반·동아리, 처음 역할 번호] */
-const MEMBERS=[],LEADER='';
-const KEY='hongdae-crew-v1';
-let S={names:['','','','',''],order:[0,1,2,3,4],ck:{},grid:presets['걷는 비트'].slice(1).map(r=>[...r].map(Number)),bpm:96,mv:[0,5,2,8],cuts:cuts0.map(c=>[...c]),log:{},who:0,counts:[]};
-try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
-if(!S.fees){const o=S.bud,d=bud0.map(b=>[b[1],b[2]]);if(Array.isArray(o)){if(o.length===7){d[3]=o[3];d[4]=o[6]}else if(o.length===5)d[3]=o[4]}S.fees=d}
-bud0.forEach((b,i)=>S.fees[i]??=[b[1],b[2]]);
-if(MEMBERS.length&&S.names.every(n=>!n.trim())){S.names=MEMBERS.map(m=>m[0]);S.order=MEMBERS.map(m=>m[2])}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-let tt;const toast=m=>{$('toast').textContent=m;clearTimeout(tt);tt=setTimeout(()=>$('toast').textContent='',2500)};
-const nm=i=>S.names[i].trim()||'크루원 '+(i+1);
-const ck=(id,t)=>`<label class="ck" for="${id}"><input type="checkbox" id="${id}" ${S.ck[id]?'checked':''}><span>${t}</span></label>`;
-
-/* 그림 */
+['11:00','11:20','홍익대학교 정문','모여서 인사하고 출발해요','홍익대학교 정문'],
+['11:20','13:30','유가네 닭갈비 홍대2호점','점심 먹고 춤과 영상 계획 세우기','유가네닭갈비 홍대2호점'],
+['13:30','13:55','아더에러','옷과 공간으로 보는 브랜딩','아더에러 홍대'],
+['13:55','14:15','블루엘리펀트','나에게 어울리는 안경 찾기','블루엘리펀트 홍대 플래그십'],
+['14:15','14:45','젠틀몬스터','전시장 같은 매장 둘러보기','젠틀몬스터 홍대 플래그십스토어'],
+['14:45','16:05','제비다방, 안무가와의 만남','3시부터 4시까지 신영준 안무가와 진로 이야기(섭외 중)','제비다방'],
+['16:05','17:05','레드로드 버스킹','공연 보고 우리도 춤추기','홍대 레드로드 버스킹'],
+['17:05','17:50','1984','책 구경하고 가벼운 저녁. 5시 50분에 지하철로 출발해요','1984 동교로 194'],
+['19:00','22:15','대학로 유니플렉스 2관','7시 30분 뮤지컬 〈빨래〉 관람, 10시 15분쯤 끝나요','대학로 유니플렉스']];
 const poses=[
 ['#fff','M100 92L96 178M100 98L56 72L34 30M100 98L146 74L172 34M96 178L60 226L70 286M96 178L142 214L138 286','104 50'],
 ['#1c1110','M100 100L104 184M100 106L52 118L28 82M100 106L142 136L112 158M104 184L74 232L36 284M104 184L140 226L144 286','92 56'],
 ['#ffd23c','M108 98L88 178M108 104L62 92L78 50M108 104L156 118L186 88M88 178L52 220L56 286M88 178L132 206L176 232','118 56'],
 ['#fff','M96 96L106 180M96 102L62 142L98 164M96 102L138 72L122 28M106 180L72 224L44 284M106 180L144 228L136 286','88 52'],
 ['#1c1110','M98 94L98 180M98 100L48 100L18 66M98 100L150 100L184 134M98 180L58 212L34 284M98 180L138 212L166 284','98 50']];
-$('dancers').innerHTML=poses.map(([c,d,h])=>`<svg viewBox="0 0 200 300" preserveAspectRatio="xMidYMax meet" style="color:${c}"><ellipse cx="102" cy="293" rx="88" ry="9"/><g><path d="${d}"/><circle cx="${h.split(' ')[0]}" cy="${h.split(' ')[1]}" r="25"/></g></svg>`).join('');
-
-/* 코스 */
-$('stops').innerHTML=stops.map((s,i)=>`<article class="stop" id="s${i}"><time>${s[0]}<small>${s[1]}까지</small></time><div><h3>${s[2]}</h3><div class="job">${s[3]} · <a href="${map(s[6])}">네이버 지도</a></div><p>${s[4]}</p><p class="job">${s[5]}</p></div><div class="todo">${s[7].map((m,j)=>ck(`${s[8]}-${j}`,m)).join('')}</div></article>`).join('');
-const MAP={"box":[118,35,908,1415],"ll":[[37.55253,126.92485],[37.553046,126.921634],[37.551686,126.922423],[37.55159,126.921146],[37.550116,126.920039],[37.546537,126.922981],[37.556374,126.925594],[37.557338,126.922847],[37.557438,126.923821]],"pts":[[693,780],[409,838],[479,687],[366,676],[268,512],[528,115],[758,1207],[516,1314],[602,1325]],"legs":[[390.0,[691,783,689,782,661,808,654,801,641,816,621,792,589,784,528,761,441,766,397,764,410,824]],[210.0,[410,824,397,764,441,766,438,711,467,707,465,698,469,685]],[230.0,[469,685,465,698,467,707,438,711,441,766,410,766,399,718,392,713,386,681]],[240.0,[386,681,368,586,303,589,269,522]],[680.0,[269,522,272,526,279,526,466,519,448,447,480,421,509,409,531,406,525,142,548,122,538,107]],[1320.0,[538,107,548,122,525,142,536,577,577,719,585,738,621,792,641,816,687,839,663,893,580,979,579,1039,589,1094,582,1102,643,1147,661,1170,671,1178,692,1189,708,1191,713,1195,720,1193,761,1205]],[420.0,[761,1205,720,1193,713,1195,639,1269,648,1278,618,1309,612,1303,533,1388,484,1316]],[170.0,[484,1316,533,1388,586,1330]]],"roads":[[[181,720,118,713],[208,690,156,645],[156,645,118,601],[234,543,225,534,118,596],[156,645,234,568,240,559,234,543],[303,589,272,526],[273,273,334,423,365,522,396,711,435,863,447,895,491,976],[381,585,389,645],[453,643,455,583],[420,643,420,584],[420,643,453,643],[453,643,481,642],[467,707,465,698,469,685],[438,711,416,696,423,671],[389,645,420,643],[389,645,403,713,399,718,392,713,368,586],[441,766,438,711],[438,711,467,707],[484,764,441,766],[441,766,410,766,330,754,232,728,181,720],[257,931,301,885,314,857,334,846,410,824],[315,1077,359,1118],[283,1047,315,1077],[215,982,283,1047],[254,1143,315,1077],[213,1128,217,1117,283,1047],[195,1121,166,1033],[195,1003,166,1033],[247,947,215,982],[215,982,195,1003],[195,1003,118,930],[118,893,215,982],[166,1033,118,997],[172,1229,118,1198],[213,1128,207,1141,229,1169],[229,1169,267,1217],[172,1229,229,1169],[118,1287,172,1229],[157,1335,207,1377],[207,1377,256,1323],[207,1377,251,1415],[179,1415,207,1377],[157,1335,118,1313],[396,1375,428,1415],[477,1310,455,1326],[455,1326,396,1375],[354,1323,396,1375],[396,1375,362,1414],[362,1414,303,1363],[260,1415,303,1363],[303,1363,256,1323],[256,1323,308,1267],[308,1267,354,1323],[308,1267,377,1192],[267,1217,308,1267],[359,1118,468,1220],[419,1254,354,1323],[468,1220,426,1266],[504,1182,468,1220],[468,1220,586,1330],[582,1102,593,1102,642,1150,709,1179,707,1194,689,1191,669,1181,632,1154],[708,1191,692,1189,671,1178,661,1170,643,1147],[671,1235,713,1195],[629,1278,671,1235],[586,1330,621,1293],[586,1330,647,1388],[647,1388,690,1360],[665,1415,647,1388],[618,1415,647,1388],[533,1388,586,1330],[514,1415,461,1340,455,1326],[851,1385,887,1398,908,1392],[908,1363,903,1354],[867,1304,891,1330],[903,1354,891,1330],[709,1353,775,1323,829,1318,853,1300,862,1300],[796,1278,671,1235],[708,1191,710,1183,716,1181,722,1187,720,1193],[717,1198,720,1193,761,1205,796,1218,806,1219,808,1228],[808,1228,717,1198],[811,1216,796,1204,780,1199,720,1193],[825,1202,878,1164],[825,1202,846,1217,867,1223,908,1227],[816,1213,825,1202],[816,1213,823,1217,822,1226],[822,1226,812,1227,809,1221,811,1216],[796,1278,862,1300],[908,1254,890,1256,822,1226],[908,1229,866,1225,836,1215,830,1210,826,1213,829,1222,826,1226,861,1243,899,1253],[867,1304,908,1268],[899,1253,908,1250],[878,1164,908,1207],[878,1164,908,1144],[793,1041,878,1164],[793,1041,843,1009],[908,1109,843,1009],[843,1009,908,964],[842,914,908,937],[793,919,842,914],[843,1009,842,914],[793,919,793,1041],[793,862,793,919],[663,893,726,923,752,925,793,919],[643,1147,793,1041],[643,1147,582,1102],[632,1154,582,1102],[582,1102,556,1124,515,1170],[582,1102,549,1065,508,1000,483,986],[587,972,522,946],[623,728,626,751,617,786],[605,706,623,728],[605,706,577,719],[515,761,519,827],[515,738,515,761],[515,761,484,764],[467,707,472,706,482,724,484,764],[515,738,542,729],[542,729,577,719],[621,792,589,784,528,761,515,761],[514,637,542,729],[481,642,484,669,513,721,515,738],[481,642,514,637],[514,637,527,633],[527,633,523,625,498,610,498,583],[527,633,549,625],[535,536,618,628,605,706],[636,563,637,582],[637,582,621,581],[637,582,639,616,635,671,626,698,623,728],[709,848,749,798,842,738,874,743,885,734],[885,734,908,740],[885,734,904,717],[908,627,888,570,893,545,908,521],[694,341,747,277,745,270,726,246],[860,35,852,57,816,111,802,155,798,179,804,227,798,242],[725,35,724,52],[724,52,760,35],[632,266,651,248],[548,122,641,232,651,248],[652,66,652,44],[652,44,693,47,708,52,724,52],[593,48,592,38],[593,48,624,44],[624,44,652,44],[624,44,629,105,625,113],[526,98,548,122],[525,58,549,53],[549,53,593,48],[581,35,592,38],[549,53,548,35],[470,67,525,58],[526,98,495,75,470,67],[469,151,491,136,526,98],[526,166,518,166,508,176,474,182],[525,142,548,122],[526,166,544,173,580,211,594,232,600,249],[474,182,476,213],[529,332,501,328],[473,349,473,328,479,316],[501,375,502,351],[473,377,501,375],[501,375,530,374],[531,406,574,394],[574,394,573,365,592,361],[528,283,556,284],[556,284,592,278],[556,284,556,302,593,299],[592,278,632,266],[592,278,593,299],[593,299,597,328,624,320,640,322],[629,344,643,340,640,322],[633,304,632,266],[667,325,667,309,680,309],[667,325,680,328,694,341],[640,322,667,325],[631,378,672,362],[672,362,694,341],[706,377,672,366],[676,413,672,366],[602,386,631,378],[574,394,602,386],[609,493,602,386],[631,378,637,430,630,496,636,563],[609,547,636,563],[609,547,619,522],[533,495,609,547],[574,483,533,483],[481,455,523,493,533,495],[480,421,509,409,531,406],[498,444,481,455],[526,518,466,519],[526,518,464,462],[534,518,526,518],[466,519,418,519],[403,520,405,544],[372,521,381,585],[368,586,357,522],[357,522,372,521],[403,520,372,521],[418,519,403,520],[418,519,394,422,390,416,386,388],[448,447,386,388],[431,406,460,437],[464,462,448,447],[466,519,448,447],[475,450,464,462],[460,437,475,450],[460,437,480,421],[448,447,460,437],[480,421,460,396],[440,378,473,377],[431,406,440,378],[440,378,442,364],[442,364,445,351],[442,364,410,344],[473,349,445,351],[473,377,473,349],[468,301,466,294,459,291],[429,286,431,283,430,254],[445,351,448,325,455,306,429,286],[367,354,429,286],[342,339,390,284],[367,354,394,377],[394,348,440,378],[394,377,431,406],[394,377,384,387],[326,422,303,370],[316,345,342,417],[384,387,348,353,316,345],[342,339,354,343,367,354],[318,329,378,256],[304,322,317,308,300,262],[318,329,342,339],[304,322,318,329],[304,322,316,345],[279,315,304,322],[282,262,288,285,304,322],[279,315,260,264],[303,370,279,315],[303,370,210,424],[342,417,326,422],[342,417,372,521],[357,522,326,422],[272,526,357,522],[269,522,236,469],[234,543,269,522],[236,469,210,424],[236,469,118,535],[210,424,118,477],[118,332,152,324],[152,324,122,270],[210,424,152,324],[152,324,279,315],[237,201,195,101],[195,101,118,131],[237,201,118,206],[122,270,118,259],[195,101,167,35],[239,88,195,101],[204,35,216,58,228,57,233,59,239,88],[347,35,374,43],[333,35,317,51,239,88],[239,88,247,114,241,119,263,207],[260,264,237,201],[263,207,282,262],[263,207,271,199,281,196,356,182,409,165,461,155,469,151],[474,182,407,191,387,205,354,214],[469,151,474,182],[374,43,470,67],[376,35,374,43],[891,1330,908,1318]],[[181,720,118,786],[208,690,181,720],[303,589,208,690],[368,586,303,589],[381,585,368,586],[420,584,381,585],[455,583,420,584],[406,1069,483,986],[406,1069,515,1170],[504,1182,394,1081],[406,1069,394,1081],[394,1081,359,1118],[359,1118,313,1166],[257,931,265,941,406,1069],[394,1081,247,947],[254,1143,213,1128],[213,1128,195,1121],[195,1121,159,1106,118,1097],[118,800,257,931],[247,947,118,824],[267,1217,157,1335],[157,1335,118,1389],[313,1166,267,1217],[313,1166,254,1143],[377,1192,313,1166],[419,1254,393,1200,377,1192],[426,1266,419,1254],[477,1310,426,1266],[621,1293,504,1182],[515,1170,629,1278],[690,1360,621,1293],[629,1278,709,1353],[552,1415,533,1388],[533,1388,484,1316,477,1310],[709,1353,776,1415],[747,1415,690,1360],[793,862,817,859,848,860,908,877],[709,848,737,864,754,867,793,862],[483,986,522,946],[522,946,641,816],[641,816,709,848],[577,719,585,738,617,786],[621,792,641,816],[549,625,577,719],[498,583,455,583],[536,577,498,583],[536,577,549,625],[798,242,908,237],[726,246,798,242],[651,248,726,246],[600,249,651,248],[524,35,525,58],[525,58,526,98],[525,142,526,166],[526,98,525,142],[527,251,600,249],[526,166,527,251],[430,254,527,251],[527,251,528,283],[528,283,529,332],[530,374,531,406],[529,332,530,374],[535,536,536,577],[534,518,535,536],[533,495,534,518],[533,483,533,495],[531,406,533,483],[260,264,282,262],[122,270,260,264],[282,262,300,262],[300,262,378,256],[378,256,430,254]]]};
-const nameOf=['홍익대 정문','유가네','아더에러','블루엘리펀트','젠틀몬스터','제비다방','레드로드 버스킹','1984','홍대입구역'];
-const side=[1,-1,1,-1,0,1,1,-1,1],mapName=nameOf.map(n=>n.replace('레드로드 버스킹','버스킹').replace('홍익대 ','홍대 '));
-const drawMap=()=>{const el=$('map'),w=el.clientWidth;if(!w)return;const[x0,y0,x1,y1]=MAP.box,k=w/(x1-x0),h=(y1-y0)*k,X=x=>((x-x0)*k).toFixed(1),Y=y=>((y1-y)*k).toFixed(1);
- const line=a=>{let d='';for(let i=0;i<a.length;i+=2)d+=(i?'L':'M')+X(a[i])+' '+Y(a[i+1]);return d};
- el.style.height=h+'px';el.setAttribute('viewBox',`0 0 ${w} ${h}`);
- const p=(d,c,s,o='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${s}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`;
- el.innerHTML=p(MAP.roads[0].map(line).join(''),'var(--bg)',3)+p(MAP.roads[1].map(line).join(''),'var(--bg)',9)
- +[['양화로',331,1001],['와우산로',851,872],['독막로',191,262]].map(r=>`<text class="rd" x="${X(r[1])}" y="${Y(r[2])}" text-anchor="middle">${r[0]}</text>`).join('')
- +p(MAP.legs.map(l=>line(l[1])).join(''),'var(--red)',5)
- +MAP.pts.map((q,i)=>{const s=side[i];return `<circle cx="${X(q[0])}" cy="${Y(q[1])}" r="13" fill="${i===8?'#1c1110':'#d92b1f'}" stroke="#fff" stroke-width="2"/><text class="no" x="${X(q[0])}" y="${+Y(q[1])+5}">${i===8?'역':i+1}</text><text x="${+X(q[0])+s*18}" y="${+Y(q[1])+(s?5:30)}" text-anchor="${s>0?'start':s?'end':'middle'}">${mapName[i]}</text>`}).join('')};
-const mapRO=new ResizeObserver(drawMap);mapRO.observe($('map'));
-$('legs').innerHTML=MAP.legs.map((l,i)=>{const q=n=>encodeURIComponent(nameOf[n])+','+MAP.ll[n].join(',');return `<li><span>${nameOf[i]} → ${nameOf[i+1]}</span><span>${l[0]}m · 약 ${Math.ceil(l[0]/50)}분 · <a href="https://map.kakao.com/link/by/walk/${q(i)}/${q(i+1)}">길 찾기</a></span></li>`}).join('');
-const at=t=>new Date(`2027-01-06T${t}:00+09:00`).getTime();
-const cur=()=>{const n=Date.now();return stops.findIndex(s=>n>=at(s[0])&&n<at(s[1]))};
-const tick=()=>{const n=Date.now(),c=cur();stops.forEach((s,i)=>$('s'+i).classList.toggle('on',i===c));
- const kst=t=>Math.floor((t+324e5)/864e5),d=kst(at('11:00'))-kst(n);
- const t=c>=0?`지금: ${stops[c][2]} (${stops[c][1]}까지)`:d>0?`출발까지 ${d}일 · 11:00 홍익대 정문 집결`:n<at('11:00')?'오늘 11:00 홍익대 정문 집결':'오늘의 일정을 모두 마쳤습니다';
+$('dancers').innerHTML=poses.map(([c,d,h])=>`<svg viewBox="0 0 200 300" style="color:${c}"><ellipse cx="102" cy="293" rx="88" ry="9"/><path d="${d}"/><circle class="h" cx="${h.split(' ')[0]}" cy="${h.split(' ')[1]}" r="25"/></svg>`).join('');
+$('team').innerHTML=(MEMBERS.length?MEMBERS:[1,2,3,4,5].map(n=>['학생 '+n,'',''])).map(m=>`<div><b>${esc(m[0])}</b><small>${esc(m[1])}</small><small>${esc(m[2])}</small></div>`).join('');
+$('lead').textContent=LEADERS;
+$('stops').innerHTML=stops.map((s,i)=>`<li id="s${i}"><time>${s[0]}</time><div><h3>${i+1}. ${s[2]}</h3><p>${s[3]} · <a href="https://map.naver.com/p/search/${encodeURIComponent(s[4])}">지도</a></p></div></li>`).join('');
+const at=t=>new Date(`2027-01-06T${t}:00+09:00`).getTime(),day=t=>Math.floor((t+324e5)/864e5);
+const tick=()=>{const n=Date.now(),c=stops.findIndex(s=>n>=at(s[0])&&n<at(s[1])),d=day(at('11:00'))-day(n);
+ stops.forEach((s,i)=>$('s'+i).classList.toggle('on',i===c));
+ const t=c>=0?'지금: '+stops[c][2]:n>=at('17:50')&&n<at('19:00')?'지금: 대학로로 이동 중':d>0?`${d}일 남았어요`:n<at('11:00')?'오늘 11시, 홍익대 정문':'오늘 일정이 끝났어요';
  if($('now').textContent!==t)$('now').textContent=t};
 tick();setInterval(tick,20000);
-
-/* 역할 */
-const drawRoles=()=>{$('roles').innerHTML=S.names.map((n,i)=>{const r=roles[S.order[i]];return `<div class="role"><label class="f" style="margin:0;align-content:start" for="n${i}">${MEMBERS[i]&&MEMBERS[i][0]===n?esc(MEMBERS[i][1]):"크루원 "+(i+1)}<input type="text" id="n${i}" maxlength="12" placeholder="이름 또는 별명" value="${esc(n)}"></label><div><b class="big">${r[0]}</b><p><b>${r[1]}.</b> ${r[2]}</p><p class="job">${r[3]}</p></div></div>`}).join('')};
-const drawWho=()=>{$('who').innerHTML=S.names.map((_,i)=>`<option value="${i}" ${i==S.who?'selected':''}>${esc(nm(i))} · ${roles[S.order[i]][0]}</option>`).join('')};
-$('roles').oninput=e=>{S.names[+e.target.id.slice(1)]=e.target.value;save();drawWho()};
-$('shuffle').onclick=()=>{const o=S.order;for(let i=4;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}save();drawRoles();drawWho();toast('역할을 새로 나눴습니다')};
-
-/* 비트 */
-const drawGrid=()=>{$('grid').innerHTML='<span></span>'+[1,2,3,4,5,6,7,8].map((n,i)=>`<i data-c="${i}">${n}</i>`).join('')+tracks.map((t,r)=>`<span>${t}</span>`+S.grid[r].map((v,c)=>`<button data-r="${r}" data-c="${c}" aria-pressed="${!!v}" aria-label="${t} ${c+1}카운트"></button>`).join('')).join('');$('bpm').value=S.bpm;$('bpmv').textContent=S.bpm};
-$('presets').innerHTML=Object.keys(presets).map(k=>`<button data-p="${k}">${k}</button>`).join('');
-$('presets').onclick=e=>{const p=presets[e.target.dataset.p];if(!p)return;S.bpm=p[0];S.grid=p.slice(1).map(r=>[...r].map(Number));save();drawGrid()};
-$('grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;const{r,c}=b.dataset;S.grid[r][c]=S.grid[r][c]?0:1;b.setAttribute('aria-pressed',!!S.grid[r][c]);save()};
-$('clear').onclick=()=>{const old=S.grid;S.grid=tracks.map(()=>Array(8).fill(0));save();drawGrid();if(old.flat().some(Boolean))toast('비트를 비웠습니다')};
-$('bpm').oninput=e=>{S.bpm=+e.target.value;$('bpmv').textContent=S.bpm;save()};
-let ac,noise,timer,step=0,next=0;
-const env=(t,v,d)=>{const g=ac.createGain();g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);g.connect(ac.destination);return g};
-const osc=(t,type,a,b,v,d)=>{const o=ac.createOscillator();o.type=type;o.frequency.setValueAtTime(a,t);o.frequency.exponentialRampToValueAtTime(b,t+d);o.connect(env(t,v,d));o.start(t);o.stop(t+d)};
-const hiss=(t,f,v,d)=>{const s=ac.createBufferSource(),q=ac.createBiquadFilter();s.buffer=noise;q.type='highpass';q.frequency.value=f;s.connect(q).connect(env(t,v,d));s.start(t);s.stop(t+d)};
-const hits=[t=>osc(t,'sine',150,45,.9,.32),t=>hiss(t,1400,.5,.18),(t,b)=>{hiss(t,7000,.22,.05);hiss(t+b/2,7000,.14,.05)},t=>osc(t,'triangle',523,784,.3,.22)];
-const show=c=>document.querySelectorAll('#grid [data-c]').forEach(b=>b.classList.toggle('hit',+b.dataset.c===c));
-const stop=()=>{clearInterval(timer);timer=0;show(-1);$('play').textContent='재생'};
-$('play').onclick=async()=>{if(timer)return stop();
- try{if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();noise=ac.createBuffer(1,ac.sampleRate,ac.sampleRate);const d=noise.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}
- await ac.resume()}catch(e){return toast('이 브라우저에서는 소리를 낼 수 없습니다')}
- if(timer)return;step=0;next=ac.currentTime+.08;$('play').textContent='멈춤';
- timer=setInterval(()=>{while(next<ac.currentTime+.12){const b=60/S.bpm,c=step;S.grid.forEach((r,i)=>r[c]&&hits[i](next,b));setTimeout(()=>timer&&show(c),Math.max(0,(next-ac.currentTime)*1000));next+=b;step=(step+1)%8}},25)};
-document.addEventListener('visibilitychange',()=>document.hidden&&timer&&stop());
-
-/* 안무와 콘티 */
-const drawMoves=()=>{$('moves').innerHTML=S.mv.map((m,i)=>`<button data-i="${i}"><b>${i*2+1}–${i*2+2} ${moves[m][0]}</b>${moves[m][1]}</button>`).join('')};
-const other=()=>{let m;do m=Math.floor(Math.random()*moves.length);while(S.mv.includes(m));return m};
-$('moves').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;S.mv[i]=other();save();drawMoves();$('moves').children[i].focus()};
-$('draw').onclick=()=>{S.mv=moves.map((_,i)=>[Math.random(),i]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);save();drawMoves()};
-$('cuts').innerHTML=S.cuts.map((c,i)=>`<div class="cut"><b>${i*6}–${i*6+6}초</b><input type="text" id="c${i}-0" aria-label="${i+1}번째 컷 카메라" value="${esc(c[0])}"><input type="text" id="c${i}-1" aria-label="${i+1}번째 컷 움직임" value="${esc(c[1])}"></div>`).join('');
-$('cuts').oninput=e=>{const[a,b]=e.target.id.slice(1).split('-');S.cuts[a][b]=e.target.value;save()};
-
-/* 기록 */
-const drawQ=()=>{const l=S.log[S.who]||{};$('qs').innerHTML=qs.map(([k,q])=>`<label class="f" for="q-${k}">${q}<textarea id="q-${k}">${esc(l[k]||'')}</textarea></label>`).join('');$('out').innerHTML=''};
-$('who').onchange=e=>{S.who=+e.target.value;save();drawQ()};
-$('qs').oninput=e=>{(S.log[S.who]??={})[e.target.id.slice(2)]=e.target.value;save()};
-$('copy').onclick=async()=>{const l=S.log[S.who]||{},t=`홍대 댄스필름 크루 진로 기록 (2027.1.6.)\n${nm(S.who)} · ${roles[S.order[S.who]][0]}\n\n`+qs.map(([k,q])=>`${q}\n${l[k]||'(아직 쓰지 않음)'}`).join('\n\n');
- try{await navigator.clipboard.writeText(t);toast('기록을 복사했습니다')}catch(e){$('out').innerHTML='<textarea id="copytext" readonly aria-label="복사할 기록" style="min-height:240px"></textarea>';$('copytext').value=t;$('copytext').select();toast('아래 글을 길게 눌러 복사하세요')}};
-
-/* 선생님 */
-if(MEMBERS.length)$('team').textContent=`인솔교사 ${LEADER}. 학생 ${MEMBERS.length}명: ${MEMBERS.map(m=>m[0]).join(', ')}. 학생 이름이 들어 있으니 이 페이지를 전체 공개로 공유하지 마세요.`;else $('team').remove();
-$('pre').innerHTML=pre.map((t,i)=>Array.isArray(t)?ck(...t):ck('pre'+i,t)).join('');$('safe').innerHTML=safe.map((t,i)=>Array.isArray(t)?ck(...t):ck('safe'+i,t)).join('');
-document.addEventListener('change',e=>{if(e.target.type==='checkbox'){S.ck[e.target.id]=e.target.checked;save()}});
-const drawCounts=()=>{$('counts').innerHTML=S.counts.length?'<ul>'+S.counts.map(c=>`<li>${esc(c)}</li>`).join('')+'</ul>':'<p>아직 기록이 없습니다. 11시 정문에서 첫 확인을 하세요.</p>'};
-$('count').onclick=()=>{const c=cur();S.counts.push(new Date().toLocaleString('ko-KR',{month:'long',day:'numeric',hour:'numeric',minute:'2-digit'})+(c>=0?' · '+stops[c][2]:'')+' · 5명');save();drawCounts()};
-$('undo').onclick=()=>{S.counts.pop();save();drawCounts()};
-const won=n=>n.toLocaleString('ko-KR')+'원';
-$('bud').innerHTML=bud0.map((b,i)=>`<tr><td>${b[0]}</td><td><input type="number" min="0" step="500" id="b${i}-0" aria-label="${b[0]} 단가" value="${+S.fees[i][0]}"></td><td><input type="number" min="0" id="b${i}-1" aria-label="${b[0]} 수량" value="${+S.fees[i][1]}"></td><td id="t${i}"></td></tr>`).join('');
-const calc=()=>{let s=0;S.fees.forEach((b,i)=>{const t=b[0]*b[1];s+=t;$('t'+i).textContent=won(t)});$('sum').textContent='모두 '+won(s)};
-$('bud').oninput=e=>{const[a,b]=e.target.id.slice(1).split('-');S.fees[a][b]=Math.max(0,+e.target.value||0);save();calc()};
-
-/* 화면 전환 */
-const tabs=['course','crew','make','log','teacher'];
-const go=first=>{const h=location.hash.slice(1),t=tabs.includes(h)?h:'course';tabs.forEach(x=>$('p-'+x).hidden=x!==t);
- document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- if(t!=='make'&&timer)stop();if(first!==true){const y=document.querySelector('main').offsetTop-document.querySelector('nav').offsetHeight;if(scrollY>y)scrollTo(0,y)}};
-addEventListener('hashchange',go);
-drawRoles();drawWho();drawGrid();drawMoves();drawQ();drawCounts();calc();go(true);
+const MAP={"box":[118,35,908,1415],"ll":[[37.55253,126.92485],[37.553046,126.921634],[37.551686,126.922423],[37.55159,126.921146],[37.550116,126.920039],[37.546537,126.922981],[37.556374,126.925594],[37.557338,126.922847],[37.557438,126.923821]],"pts":[[693,780],[409,838],[479,687],[366,676],[268,512],[528,115],[758,1207],[516,1314],[602,1325]],"legs":[[390.0,[691,783,689,782,661,808,654,801,641,816,621,792,589,784,528,761,441,766,397,764,410,824]],[210.0,[410,824,397,764,441,766,438,711,467,707,465,698,469,685]],[230.0,[469,685,465,698,467,707,438,711,441,766,410,766,399,718,392,713,386,681]],[240.0,[386,681,368,586,303,589,269,522]],[680.0,[269,522,272,526,279,526,466,519,448,447,480,421,509,409,531,406,525,142,548,122,538,107]],[1320.0,[538,107,548,122,525,142,536,577,577,719,585,738,621,792,641,816,687,839,663,893,580,979,579,1039,589,1094,582,1102,643,1147,661,1170,671,1178,692,1189,708,1191,713,1195,720,1193,761,1205]],[420.0,[761,1205,720,1193,713,1195,639,1269,648,1278,618,1309,612,1303,533,1388,484,1316]],[170.0,[484,1316,533,1388,586,1330]]],"roads":[[[181,720,118,713],[208,690,156,645],[156,645,118,601],[234,543,225,534,118,596],[156,645,234,568,240,559,234,543],[303,589,272,526],[273,273,334,423,365,522,396,711,435,863,447,895,491,976],[381,585,389,645],[453,643,455,583],[420,643,420,584],[420,643,453,643],[453,643,481,642],[467,707,465,698,469,685],[438,711,416,696,423,671],[389,645,420,643],[389,645,403,713,399,718,392,713,368,586],[441,766,438,711],[438,711,467,707],[484,764,441,766],[441,766,410,766,330,754,232,728,181,720],[257,931,301,885,314,857,334,846,410,824],[315,1077,359,1118],[283,1047,315,1077],[215,982,283,1047],[254,1143,315,1077],[213,1128,217,1117,283,1047],[195,1121,166,1033],[195,1003,166,1033],[247,947,215,982],[215,982,195,1003],[195,1003,118,930],[118,893,215,982],[166,1033,118,997],[172,1229,118,1198],[213,1128,207,1141,229,1169],[229,1169,267,1217],[172,1229,229,1169],[118,1287,172,1229],[157,1335,207,1377],[207,1377,256,1323],[207,1377,251,1415],[179,1415,207,1377],[157,1335,118,1313],[396,1375,428,1415],[477,1310,455,1326],[455,1326,396,1375],[354,1323,396,1375],[396,1375,362,1414],[362,1414,303,1363],[260,1415,303,1363],[303,1363,256,1323],[256,1323,308,1267],[308,1267,354,1323],[308,1267,377,1192],[267,1217,308,1267],[359,1118,468,1220],[419,1254,354,1323],[468,1220,426,1266],[504,1182,468,1220],[468,1220,586,1330],[582,1102,593,1102,642,1150,709,1179,707,1194,689,1191,669,1181,632,1154],[708,1191,692,1189,671,1178,661,1170,643,1147],[671,1235,713,1195],[629,1278,671,1235],[586,1330,621,1293],[586,1330,647,1388],[647,1388,690,1360],[665,1415,647,1388],[618,1415,647,1388],[533,1388,586,1330],[514,1415,461,1340,455,1326],[851,1385,887,1398,908,1392],[908,1363,903,1354],[867,1304,891,1330],[903,1354,891,1330],[709,1353,775,1323,829,1318,853,1300,862,1300],[796,1278,671,1235],[708,1191,710,1183,716,1181,722,1187,720,1193],[717,1198,720,1193,761,1205,796,1218,806,1219,808,1228],[808,1228,717,1198],[811,1216,796,1204,780,1199,720,1193],[825,1202,878,1164],[825,1202,846,1217,867,1223,908,1227],[816,1213,825,1202],[816,1213,823,1217,822,1226],[822,1226,812,1227,809,1221,811,1216],[796,1278,862,1300],[908,1254,890,1256,822,1226],[908,1229,866,1225,836,1215,830,1210,826,1213,829,1222,826,1226,861,1243,899,1253],[867,1304,908,1268],[899,1253,908,1250],[878,1164,908,1207],[878,1164,908,1144],[793,1041,878,1164],[793,1041,843,1009],[908,1109,843,1009],[843,1009,908,964],[842,914,908,937],[793,919,842,914],[843,1009,842,914],[793,919,793,1041],[793,862,793,919],[663,893,726,923,752,925,793,919],[643,1147,793,1041],[643,1147,582,1102],[632,1154,582,1102],[582,1102,556,1124,515,1170],[582,1102,549,1065,508,1000,483,986],[587,972,522,946],[623,728,626,751,617,786],[605,706,623,728],[605,706,577,719],[515,761,519,827],[515,738,515,761],[515,761,484,764],[467,707,472,706,482,724,484,764],[515,738,542,729],[542,729,577,719],[621,792,589,784,528,761,515,761],[514,637,542,729],[481,642,484,669,513,721,515,738],[481,642,514,637],[514,637,527,633],[527,633,523,625,498,610,498,583],[527,633,549,625],[535,536,618,628,605,706],[636,563,637,582],[637,582,621,581],[637,582,639,616,635,671,626,698,623,728],[709,848,749,798,842,738,874,743,885,734],[885,734,908,740],[885,734,904,717],[908,627,888,570,893,545,908,521],[694,341,747,277,745,270,726,246],[860,35,852,57,816,111,802,155,798,179,804,227,798,242],[725,35,724,52],[724,52,760,35],[632,266,651,248],[548,122,641,232,651,248],[652,66,652,44],[652,44,693,47,708,52,724,52],[593,48,592,38],[593,48,624,44],[624,44,652,44],[624,44,629,105,625,113],[526,98,548,122],[525,58,549,53],[549,53,593,48],[581,35,592,38],[549,53,548,35],[470,67,525,58],[526,98,495,75,470,67],[469,151,491,136,526,98],[526,166,518,166,508,176,474,182],[525,142,548,122],[526,166,544,173,580,211,594,232,600,249],[474,182,476,213],[529,332,501,328],[473,349,473,328,479,316],[501,375,502,351],[473,377,501,375],[501,375,530,374],[531,406,574,394],[574,394,573,365,592,361],[528,283,556,284],[556,284,592,278],[556,284,556,302,593,299],[592,278,632,266],[592,278,593,299],[593,299,597,328,624,320,640,322],[629,344,643,340,640,322],[633,304,632,266],[667,325,667,309,680,309],[667,325,680,328,694,341],[640,322,667,325],[631,378,672,362],[672,362,694,341],[706,377,672,366],[676,413,672,366],[602,386,631,378],[574,394,602,386],[609,493,602,386],[631,378,637,430,630,496,636,563],[609,547,636,563],[609,547,619,522],[533,495,609,547],[574,483,533,483],[481,455,523,493,533,495],[480,421,509,409,531,406],[498,444,481,455],[526,518,466,519],[526,518,464,462],[534,518,526,518],[466,519,418,519],[403,520,405,544],[372,521,381,585],[368,586,357,522],[357,522,372,521],[403,520,372,521],[418,519,403,520],[418,519,394,422,390,416,386,388],[448,447,386,388],[431,406,460,437],[464,462,448,447],[466,519,448,447],[475,450,464,462],[460,437,475,450],[460,437,480,421],[448,447,460,437],[480,421,460,396],[440,378,473,377],[431,406,440,378],[440,378,442,364],[442,364,445,351],[442,364,410,344],[473,349,445,351],[473,377,473,349],[468,301,466,294,459,291],[429,286,431,283,430,254],[445,351,448,325,455,306,429,286],[367,354,429,286],[342,339,390,284],[367,354,394,377],[394,348,440,378],[394,377,431,406],[394,377,384,387],[326,422,303,370],[316,345,342,417],[384,387,348,353,316,345],[342,339,354,343,367,354],[318,329,378,256],[304,322,317,308,300,262],[318,329,342,339],[304,322,318,329],[304,322,316,345],[279,315,304,322],[282,262,288,285,304,322],[279,315,260,264],[303,370,279,315],[303,370,210,424],[342,417,326,422],[342,417,372,521],[357,522,326,422],[272,526,357,522],[269,522,236,469],[234,543,269,522],[236,469,210,424],[236,469,118,535],[210,424,118,477],[118,332,152,324],[152,324,122,270],[210,424,152,324],[152,324,279,315],[237,201,195,101],[195,101,118,131],[237,201,118,206],[122,270,118,259],[195,101,167,35],[239,88,195,101],[204,35,216,58,228,57,233,59,239,88],[347,35,374,43],[333,35,317,51,239,88],[239,88,247,114,241,119,263,207],[260,264,237,201],[263,207,282,262],[263,207,271,199,281,196,356,182,409,165,461,155,469,151],[474,182,407,191,387,205,354,214],[469,151,474,182],[374,43,470,67],[376,35,374,43],[891,1330,908,1318]],[[181,720,118,786],[208,690,181,720],[303,589,208,690],[368,586,303,589],[381,585,368,586],[420,584,381,585],[455,583,420,584],[406,1069,483,986],[406,1069,515,1170],[504,1182,394,1081],[406,1069,394,1081],[394,1081,359,1118],[359,1118,313,1166],[257,931,265,941,406,1069],[394,1081,247,947],[254,1143,213,1128],[213,1128,195,1121],[195,1121,159,1106,118,1097],[118,800,257,931],[247,947,118,824],[267,1217,157,1335],[157,1335,118,1389],[313,1166,267,1217],[313,1166,254,1143],[377,1192,313,1166],[419,1254,393,1200,377,1192],[426,1266,419,1254],[477,1310,426,1266],[621,1293,504,1182],[515,1170,629,1278],[690,1360,621,1293],[629,1278,709,1353],[552,1415,533,1388],[533,1388,484,1316,477,1310],[709,1353,776,1415],[747,1415,690,1360],[793,862,817,859,848,860,908,877],[709,848,737,864,754,867,793,862],[483,986,522,946],[522,946,641,816],[641,816,709,848],[577,719,585,738,617,786],[621,792,641,816],[549,625,577,719],[498,583,455,583],[536,577,498,583],[536,577,549,625],[798,242,908,237],[726,246,798,242],[651,248,726,246],[600,249,651,248],[524,35,525,58],[525,58,526,98],[525,142,526,166],[526,98,525,142],[527,251,600,249],[526,166,527,251],[430,254,527,251],[527,251,528,283],[528,283,529,332],[530,374,531,406],[529,332,530,374],[535,536,536,577],[534,518,535,536],[533,495,534,518],[533,483,533,495],[531,406,533,483],[260,264,282,262],[122,270,260,264],[282,262,300,262],[300,262,378,256],[378,256,430,254]]]};
+const label=['홍대 정문','유가네','아더에러','블루엘리펀트','젠틀몬스터','제비다방','버스킹','1984','홍대입구역'],side=[1,-1,1,-1,0,1,1,-1,1];
+const draw=()=>{const el=$('map'),w=el.clientWidth;if(!w)return;const[x0,y0,x1,y1]=MAP.box,k=w/(x1-x0),h=(y1-y0)*k,X=x=>((x-x0)*k).toFixed(1),Y=y=>((y1-y)*k).toFixed(1);
+ const line=a=>{let d='';for(let i=0;i<a.length;i+=2)d+=(i?'L':'M')+X(a[i])+' '+Y(a[i+1]);return d};
+ const p=(d,c,s)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${s}" stroke-linecap="round" stroke-linejoin="round"/>`;
+ el.style.height=h+'px';el.setAttribute('viewBox',`0 0 ${w} ${h}`);
+ el.innerHTML=p(MAP.roads[0].map(line).join(''),'var(--bg)',3)+p(MAP.roads[1].map(line).join(''),'var(--bg)',9)+p(MAP.legs.map(l=>line(l[1])).join(''),'var(--red)',5)
+ +MAP.pts.map((q,i)=>{const s=side[i],x=+X(q[0]),y=+Y(q[1]);return `<circle cx="${x}" cy="${y}" r="13" fill="${i===8?'#1c1110':'#d92b1f'}" stroke="#fff" stroke-width="2"/><text class="no" x="${x}" y="${y+5}">${i===8?'역':i+1}</text><text x="${x+s*18}" y="${y+(s?5:30)}" text-anchor="${s>0?'start':s?'end':'middle'}">${label[i]}</text>`}).join('')};
+const mapRO=new ResizeObserver(draw);mapRO.observe($('map'));
 }
 </script>
 </body>
