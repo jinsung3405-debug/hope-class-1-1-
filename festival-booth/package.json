@@ -1,0 +1,6 @@
+{
+  "name": "festival-booth",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" }
+}
